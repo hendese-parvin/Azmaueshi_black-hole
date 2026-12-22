@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070B14">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css">
+<title>آزمایشگاه سیاه‌چاله · هندسه‌ی پروین</title>
+<meta name="author" content="هندسه‌ی پروین">
+<meta property="og:title" content="آزمایشگاه سیاه‌چاله · هندسه‌ی پروین">
+<meta property="og:description" content="شبیه‌ساز تعاملی سیاه‌چالهٔ شوارتزشیلد و سفر بی‌بازگشت — کانال هندسه‌ی پروین">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#070B14;--bg2:#0D1422;--surf:#121D2E;--hi:#1B2B40;--blue:#55B8E8;--teal:#55D6C2;--gold:#D6A45E;--fg:#E8EDF5;--mut:#8796AA;--line:#26364B;--glass:rgba(13,20,34,.78);--r:8px}
+html,body{height:100%;background:var(--bg);color:var(--fg);font-family:Vazirmatn,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:14px;-webkit-font-smoothing:antialiased}
+body{display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+.ic{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+button{font:inherit;color:var(--fg);background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:8px 14px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;justify-content:center;transition:background .18s,border-color .18s,color .18s,transform .1s}
+button:hover{background:var(--hi)}
+button:active{transform:scale(.97)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button.on{border-color:var(--blue);background:rgba(85,184,232,.13)}
+button:disabled{opacity:.5;cursor:not-allowed}
+@media(pointer:coarse){button{min-height:44px}}
+
+/* نوار ناوبری */
+.topbar{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--bg2);border-bottom:1px solid var(--line);flex:none;overflow-x:auto;scrollbar-width:none}
+.topbar::-webkit-scrollbar{display:none}
+.brand{display:flex;align-items:center;gap:9px;margin-inline-end:10px;flex:none}
+.brand svg{width:28px;height:28px}
+.brand h1{font-size:15px;font-weight:700;white-space:nowrap}
+.brand small{display:block;font-size:11px;color:var(--mut);font-weight:400}
+.nav{display:flex;gap:4px}
+.nav button{background:transparent;border:0;color:var(--mut);padding:9px 14px;border-radius:var(--r)}
+.nav button:hover{color:var(--fg);background:var(--surf)}
+.nav button.on{color:var(--fg);background:var(--surf);box-shadow:inset 0 -2px 0 var(--blue)}
+.nav button.cine{color:var(--gold);border:1px solid rgba(214,164,94,.4)}
+.nav button.cine:hover{background:rgba(214,164,94,.1)}
+.topbar .sp{margin-inline-start:auto}
+.topbar .sciB{background:transparent;color:var(--mut);border-color:var(--line)}
+.subbar{display:flex;align-items:center;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--bg);flex:none}
+.subbar.hide{display:none}
+.seg{display:inline-flex;gap:2px;padding:3px;background:var(--bg2);border:1px solid var(--line);border-radius:10px}
+.seg button{background:transparent;border:0;color:var(--mut);padding:6px 14px;border-radius:7px}
+.seg button.on{background:var(--hi);color:var(--fg)}
+.seg button.on .ic{color:var(--blue)}
+
+main{flex:1;position:relative;min-height:0}
+section{position:absolute;inset:0;display:none}
+section.on{display:flex;animation:fin .3s ease}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+section.sim{direction:ltr;flex-direction:column}
+.view{flex:1;min-width:0;min-height:0;position:relative;direction:ltr;background:#000}
+canvas{width:100%;height:100%;display:block;touch-action:none}
+
+/* رویه‌های اطلاعاتی روی نما */
+.ov{position:absolute;pointer-events:none;display:flex;gap:6px;direction:rtl}
+.ov.tl{top:10px;left:10px}.ov.tr{top:10px;right:10px}.ov.bl{bottom:10px;left:10px}.ov.br{bottom:10px;right:10px}
+.chip{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:var(--r);padding:5px 10px;font-size:12px;color:var(--fg);display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}
+.chip small{color:var(--mut);font-size:12px}
+.chip b{font-weight:600}
+.chip:empty{display:none}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(85,214,194,.18)}
+#camInfo{color:var(--teal)}
+@media(max-width:899px) and (orientation:portrait){.ov.br{display:none}}
+
+/* پنل کنترل */
+.panel{background:var(--bg2);border-top:1px solid var(--line);direction:rtl;flex:none;order:2;min-height:0}
+.panel.static{padding:10px 14px calc(10px + env(safe-area-inset-bottom));max-height:42%;overflow:auto}
+.phead{display:flex;align-items:center;gap:8px;padding:8px 12px}
+.grab{flex:1;justify-content:flex-start;background:transparent;border:0;padding:6px 4px;font-weight:600}
+.grab .chev{margin-inline-start:auto;transition:transform .2s;color:var(--mut)}
+.panel.open .grab .chev{transform:rotate(180deg)}
+.phen{border:0}
+.phen>summary{display:none}
+.phen .gb{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 12px 10px}
+.phen .gb::-webkit-scrollbar{display:none}
+.phen .sw{flex:none;width:auto;padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surf);gap:6px;margin:0}
+.phen .sw i{display:none}
+.phen .sw.on{border-color:var(--blue);background:rgba(85,184,232,.13)}
+.phen .lnk{display:none}
+.more{display:none}
+.panel.open .more{display:block;max-height:46vh;overflow:auto;border-top:1px solid var(--line);animation:fin .25s ease}
+.grp{border-bottom:1px solid var(--line)}
+.grp>summary{list-style:none;display:flex;align-items:center;gap:9px;padding:12px 14px;color:var(--mut);font-size:12.5px;font-weight:600;cursor:pointer;user-select:none}
+.grp>summary::-webkit-details-marker{display:none}
+.grp>summary .chev{margin-inline-start:auto;transition:transform .2s}
+.grp[open]>summary .chev{transform:rotate(180deg)}
+.grp[open]>summary{color:var(--fg)}
+.grp[open]>summary>.ic:first-child{color:var(--blue)}
+.gb{padding:0 14px 14px}
+.grp[open] .gb{animation:fin .25s ease}
+
+/* ردیف اسلایدر */
+.row{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:baseline;margin:8px 0 12px}
+.row label{grid-column:1;grid-row:1;color:var(--mut);font-size:12.5px}
+.row output{grid-column:2;grid-row:1;text-align:left;direction:ltr;font-variant-numeric:tabular-nums;color:var(--fg);font-weight:600;min-width:52px}
+.row input{grid-column:1/-1;grid-row:2;width:100%;min-width:0}
+input[type=range]{-webkit-appearance:none;appearance:none;height:22px;background:transparent;accent-color:var(--blue)}
+input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:var(--line)}
+input[type=range]::-moz-range-track{height:3px;border-radius:3px;background:var(--line)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:-6.5px;border-radius:50%;background:var(--blue);border:2px solid var(--bg2);box-shadow:0 0 0 1px var(--blue)}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--blue);border:2px solid var(--bg2)}
+
+/* کلید روشن/خاموش */
+.sw{display:flex;width:100%;align-items:center;gap:10px;padding:9px 8px;margin:1px 0;border:0;background:transparent;text-align:right;justify-content:flex-start}
+.sw:hover{background:var(--surf)}
+.sw .ic{color:var(--mut)}
+.sw.on .ic{color:var(--blue)}
+.sw span{flex:1}
+.sw i{direction:ltr;width:34px;height:19px;border-radius:999px;background:var(--bg);border:1px solid var(--line);position:relative;flex:none;transition:background .2s,border-color .2s}
+.sw i::after{content:'';position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;background:var(--mut);transition:transform .2s,background .2s}
+.sw.on{background:transparent}
+.sw.on i{background:rgba(85,184,232,.2);border-color:var(--blue)}
+.sw.on i::after{background:var(--blue);transform:translateX(15px)}
+.lnk{width:100%;justify-content:space-between;background:transparent;border:0;color:var(--mut);padding:9px 8px}
+.lnk:hover{color:var(--fg)}
+.btnrow{display:flex;gap:8px;margin:6px 0}
+.btnrow button{flex:1}
+.primary{background:var(--blue);border-color:var(--blue);color:#04121c;font-weight:600}
+.primary:hover{background:#7accf0}
+.note{color:var(--mut);line-height:1.95;font-size:12.5px;margin-top:8px}
+.hint{color:var(--mut)}
+
+/* محاسبه‌گر */
+.scroll{overflow:auto;padding:22px 16px;max-width:760px;width:100%;margin:auto}
+.scroll h2{font-size:18px;margin-bottom:4px}
+.scroll h2+p{color:var(--mut);margin-bottom:16px;font-size:13px}
+#presets{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+#presets button{padding:6px 13px;font-size:13px;border-radius:999px}
+#calc .row{margin:10px 0 14px}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+td{padding:11px 4px;border-bottom:1px solid var(--line);line-height:1.7}
+td:first-child{color:var(--mut)}
+td:last-child{text-align:left;direction:ltr;color:var(--teal);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* چیدمان دسکتاپ و افقیِ کم‌ارتفاع: نما ≈ ۷۰٪، پنل راست */
+@media(min-width:900px),(orientation:landscape) and (max-height:520px){
+ section.sim{flex-direction:row}
+ .panel{width:clamp(290px,27vw,380px);border-top:0;border-left:1px solid var(--line);display:flex;flex-direction:column;overflow:auto;max-height:none}
+ .panel.static{max-height:none;padding:6px 0}
+ .panel.static>*{padding-inline:14px}
+ .panel>*{flex:none}
+ .grab .chev,.grab svg:first-child{display:none}
+ .grab{cursor:default;padding-inline:6px}
+ .panel .more,.panel.open .more{display:contents;max-height:none;border:0;animation:none;overflow:visible}
+ .phead{order:0;border-bottom:1px solid var(--line)}
+ .g-pre{order:1}.g-view{order:2}.phen{order:3}.g-par{order:4}.g-help{order:5}
+ .phen>summary{display:flex}
+ .phen .gb{display:block;padding:0 14px 14px;overflow:visible}
+ .phen .sw{width:100%;padding:9px 8px;border:0;border-radius:var(--r);background:transparent;gap:10px}
+ .phen .sw i{display:block}
+ .phen .sw.on{border:0;background:transparent}
+ .phen .lnk{display:flex}
+}
+
+/* لایه‌های تمام‌صفحه */
+#intro,#end,#sci{position:fixed;inset:0;z-index:5;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;line-height:2}
+#intro.on,#end.on,#sci.on{display:flex;animation:fin .6s ease}
+#intro{overflow:auto;justify-content:safe center;background:radial-gradient(circle at 50% 38%,#000 0 15%,#f1e3c6 15.6%,#D6A45E 17.5%,#7a4a1c 23%,rgba(10,10,16,.92) 38%,#070B14 62%)}
+#intro h2{font-size:clamp(34px,9vw,62px);margin-top:22vh;line-height:1.3;font-weight:800;text-shadow:0 0 40px #000,0 0 12px #000}
+#intro p{max-width:560px;color:#d3dae6;text-shadow:0 0 10px #000,0 0 4px #000}
+#intro button:not(.big),#end button:not(.big){background:rgba(13,20,34,.7);backdrop-filter:blur(8px)}
+#end{background:rgba(3,5,10,.9)}
+#end h2{font-size:clamp(30px,8vw,52px);font-weight:800}
+#end p{max-width:520px;color:#c3cbdb}
+#sci{background:rgba(7,11,20,.97);z-index:6;justify-content:flex-start;overflow:auto;text-align:right}
+#sci div{max-width:640px;margin:auto;padding:8px 0}#sci h3{color:var(--teal);margin:18px 0 6px;font-size:15px}#sci p{color:#cfd6e4;line-height:2.05}
+.big{font-size:18px;padding:14px 36px;background:var(--blue);border:0;color:#04121c;font-weight:700;border-radius:10px}
+.big:hover{background:#7accf0}
+#story{display:none;pointer-events:none;position:fixed;inset:0;z-index:4}
+body.cinema #story{display:block}
+body.cinema .topbar,body.cinema .subbar,body.cinema .panel,body.cinema .ov,body.cinema #hud{display:none}
+body.cinema section.sim .view{position:fixed;inset:0}
+#bar{position:absolute;bottom:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(0,0,0,.8) 55%);pointer-events:auto;font-size:13px;direction:ltr}
+#bar input{flex:1;min-width:70px}#bar #seekr{flex:3;min-width:140px}#bar button{padding:6px 13px;background:rgba(13,20,34,.7);backdrop-filter:blur(8px)}
+#cap{position:absolute;bottom:calc(var(--barh,96px) + 22px);inset-inline:20px;text-align:center;font-size:clamp(16px,3.6vw,27px);font-weight:500;line-height:1.8;text-shadow:0 0 18px #000,0 0 6px #000,0 2px 2px #000;opacity:0;max-height:38vh;overflow:hidden}
+#cap.show{animation:cap .9s forwards}
+@keyframes cap{from{opacity:0;transform:translateY(10px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){#cap.show{animation:none;opacity:1}*{animation:none!important;transition:none!important}}
+#tele{position:absolute;top:14px;right:14px;font-size:13px;line-height:2;color:#f1dcb8;text-shadow:0 0 8px #000;background:rgba(7,11,20,.55);backdrop-filter:blur(8px);padding:6px 14px;border-radius:var(--r);border:1px solid var(--line)}
+#tele:empty{display:none}
+#quit{position:absolute;top:14px;left:14px;pointer-events:auto;background:rgba(13,20,34,.7);backdrop-filter:blur(8px)}
+#story button,#story input{pointer-events:auto}
+
+/* ───── ارتقاها: سطح‌ها، راهنما، پیش‌تنظیم، ورودی عددی ───── */
+[hidden]{display:none!important}
+.subbar{justify-content:space-between;gap:10px;overflow-x:auto;scrollbar-width:none}
+.subbar::-webkit-scrollbar{display:none}
+.seg{flex:none}
+.ov.bl{flex-direction:column;align-items:flex-start}
+#physInfo{color:var(--teal)}#physInfo b{color:var(--gold);font-weight:600}
+.row output{cursor:text;border-bottom:1px dotted var(--mut)}
+.numin{width:84px;background:var(--bg);border:1px solid var(--blue);border-radius:6px;color:var(--fg);padding:2px 6px;direction:ltr;text-align:left;font:inherit;font-weight:600}
+.tag{display:inline-block;margin-inline-start:6px;padding:0 6px;border:1px solid var(--line);border-radius:999px;font-size:10.5px;font-style:normal;color:var(--mut);line-height:1.6;vertical-align:middle}
+.tag.c{color:var(--teal);border-color:rgba(85,214,194,.4)}
+.presets{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.presets button{padding:9px 6px;font-size:13px}
+.mini{width:100%;margin-top:6px;padding:6px 10px;font-size:12.5px;background:transparent;color:var(--mut)}
+.mini:hover{color:var(--fg)}
+.phen .mini{display:none}
+.swrap{display:contents}
+.help,.helpbox{display:none}
+.help{width:26px;height:26px;min-height:0;padding:0;border-radius:50%;color:var(--mut);background:transparent;flex:none}
+.help[aria-expanded=true]{color:var(--blue);border-color:var(--blue)}
+.helpbox{margin:2px 8px 8px;padding:8px 10px;background:var(--surf);border-right:2px solid var(--teal);border-radius:6px;color:#cfd6e4;font-size:12.5px;line-height:1.9}
+.g-help{display:block}
+.g-help p{color:#cfd6e4;font-size:12.5px;line-height:1.9;margin:6px 0}.g-help b{color:var(--teal)}
+@media(min-width:900px),(orientation:landscape) and (max-height:520px){
+ .swrap{display:flex;align-items:center;gap:4px}.swrap .sw{flex:1}
+ .help{display:inline-flex}.helpbox{display:block}.g-help{display:none}.phen .mini{display:block}
+}
+body.lvl-simple .adv,body.lvl-simple .g-par,body.lvl-simple .g-pre,body.lvl-simple .lnk,body.lvl-simple #physInfo,body.lvl-simple .g-help{display:none}
+body.lvl-cine .topbar,body.lvl-cine .subbar,body.lvl-cine .panel,body.lvl-cine .ov{display:none}
+body.lvl-cine #bh .view{position:fixed;inset:0}
+.uiBack{display:none}
+body.lvl-cine .uiBack{display:inline-flex;position:fixed;top:12px;left:12px;z-index:3;background:rgba(13,20,34,.7);backdrop-filter:blur(8px)}
+body.cinema .uiBack{display:none}
+#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,12px);z-index:9;background:var(--hi);border:1px solid var(--blue);padding:8px 16px;border-radius:var(--r);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ───── پالایش نهایی: مقیاس طلایی (φ≈1.618) به‌صورت سبک ─────
+   فاصله‌ها فیبوناچی (۵،۸،۱۳،۲۱،۳۴)، مقیاس نوشتار ×۱٫۲۷ (=√φ)، کنترل ۳۴ و دکمهٔ اصلی ۵۵ (≈۳۴×φ)،
+   عرض پنل ≈ ۱/φ³ عرض صفحه (نما ≈ ۷۶٪)، نقطهٔ کانونی صفحهٔ آغاز در ۳۸٫۲٪ ارتفاع، ستون‌های محاسبه‌گر ۱ به φ */
+:root{--s1:5px;--s2:8px;--s3:13px;--s4:21px;--s5:34px;--h:34px;--H:55px;--t0:12px;--t1:14px;--t2:17.8px;--t3:22.6px}
+html,body{font-family:Vazirmatn,VazirLocal,"Segoe UI",Tahoma,system-ui,sans-serif}
+@font-face{font-family:VazirLocal;src:local('Vazirmatn'),local('Vazirmatn Regular'),local('Vazir');font-display:swap}
+button{padding:0 var(--s3);min-height:var(--h);gap:var(--s2)}
+@media(pointer:coarse){button{min-height:44px}}
+.topbar{gap:var(--s3);padding:var(--s2) var(--s4)}
+.brand{gap:var(--s3)}.brand svg{width:34px;height:34px}
+.nav button{padding:0 var(--s3)}
+.subbar{padding:var(--s2) var(--s4)}
+.seg button{padding:0 var(--s3);min-height:28px}
+.phen .sw,.sw{min-height:var(--h)}
+.row{margin:var(--s2) 0 var(--s3)}
+.gb{padding:0 var(--s3) var(--s3)}
+.mini{min-height:28px}
+.big{min-height:var(--H);padding:0 var(--s5);font-size:var(--t2)}
+.chip{padding:var(--s1) 10px}
+@media(min-width:900px),(orientation:landscape) and (max-height:520px){
+ .panel{width:clamp(300px,23.6vw,400px)}
+}
+/* صفحهٔ آغاز */
+#intro{justify-content:flex-start;padding:var(--s4);gap:var(--s3);background:radial-gradient(circle at 50% 38.2%,#000 0 9vmin,#f1e3c6 9.3vmin,#D6A45E 10.4vmin,#7a4a1c 13vmin,rgba(10,10,16,.92) 22vmin,#070B14 44vmin)}
+#intro .hero{margin-top:calc(38.2vh + 11vmin);display:flex;flex-direction:column;align-items:center;gap:var(--s3);max-width:620px;padding-bottom:var(--s5)}
+.eyebrow{font-size:var(--t0);color:var(--gold);border:1px solid rgba(214,164,94,.4);border-radius:999px;padding:0 var(--s3);line-height:2}
+#intro h2{margin-top:0;font-size:clamp(34px,7vw,58px);line-height:1.25}
+#intro .lead{font-size:var(--t2);color:#d7deea;text-shadow:0 0 10px #000;line-height:1.9}
+.ilinks{display:flex;gap:var(--s2);flex-wrap:wrap;justify-content:center}
+#intro .ilinks button,#end .ilinks button{background:rgba(13,20,34,.7);backdrop-filter:blur(8px);color:var(--mut)}
+#intro .ilinks button:hover,#end .ilinks button:hover{color:var(--fg)}
+#intro .ilinks button.on{color:var(--fg)}
+.facts{display:flex;gap:var(--s4);list-style:none;color:var(--mut);font-size:var(--t0);flex-wrap:wrap;justify-content:center}
+.facts li::before{content:'';display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--teal);margin-inline-end:6px;vertical-align:middle}
+#intro .warn{font-size:var(--t0);color:var(--mut);max-width:460px;line-height:1.9}
+@media(max-height:520px){#intro .hero{margin-top:calc(30vh + 8vmin)}}
+#end{justify-content:center;gap:var(--s3)}
+#end p{font-size:var(--t2)}
+/* راهنمای علمی */
+#sci>div{width:100%}
+#sci h2{font-size:var(--t3);margin-bottom:var(--s2)}
+#sci h3{display:flex;align-items:center;gap:var(--s2);margin:var(--s4) 0 6px}
+#sci h3::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c,var(--teal))}
+#sci h3:nth-of-type(1){--c:var(--teal);color:var(--teal)}#sci h3:nth-of-type(2){--c:var(--gold);color:var(--gold)}#sci h3:nth-of-type(3){--c:var(--mut);color:var(--mut)}#sci h3:nth-of-type(4){--c:var(--blue);color:var(--blue)}
+#sci .primary{margin-top:var(--s4)}
+/* محاسبه‌گر: دو ستون با نسبت ۱ به φ */
+.scroll{max-width:1000px;padding:var(--s5) var(--s4)}
+.scroll h2{font-size:var(--t3)}
+.scroll .sub{color:var(--mut);margin-bottom:var(--s4);font-size:13px}
+.cgrid{display:grid;grid-template-columns:1fr 1.618fr;gap:var(--s5);align-items:start}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr;gap:var(--s4)}}
+tr:first-child td:last-child{color:var(--gold)}
+
+/* ───── برند: کانال هندسه‌ی پروین ───── */
+.logo{display:block;object-fit:contain;flex:none}
+.brand .logo{width:36px;height:36px}
+.brand h1 small{color:var(--gold)}
+#intro .lockup{position:absolute;top:var(--s4);inset-inline:0;display:flex;flex-direction:column;align-items:center;gap:var(--s1);pointer-events:none;color:#e8edf5;font-size:13px;font-weight:600;text-shadow:0 0 10px #000}
+#intro .lockup .logo{width:clamp(52px,9vmin,76px);height:clamp(52px,9vmin,76px)}
+#intro .lockup small{font-weight:400;color:var(--mut);font-size:11px}
+.by{display:flex;align-items:center;justify-content:center;gap:var(--s2);color:var(--mut);font-size:12px;margin-top:var(--s4)}
+.by .logo{width:24px;height:24px;opacity:.9}
+#sci .by{justify-content:flex-start}
+#wm{position:fixed;top:62px;left:14px;z-index:3;display:none;align-items:center;gap:8px;pointer-events:none;opacity:.5;font-size:12px;color:#e8edf5;text-shadow:0 0 6px #000;direction:rtl}
+#wm .logo{width:26px;height:26px}
+body.cinema #wm,body.lvl-cine #wm{display:flex}
+#credit{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s3);opacity:0;pointer-events:none;text-shadow:0 0 16px #000;text-align:center}
+#credit .logo{width:clamp(84px,18vmin,150px);height:clamp(84px,18vmin,150px)}
+#credit b{font-size:clamp(20px,4.6vw,34px);font-weight:700}
+#credit span{color:#c3cbdb;font-size:clamp(12px,2.4vw,16px)}
+
+/* ───── پرتو نور و مدار: پنل گسترده ───── */
+.panel.static>.grp{padding-inline:0}
+.panel.static .grp>summary{padding:var(--s3) var(--s4)}
+.panel.static .gb{padding:0 var(--s4) var(--s3)}
+.seg.full{display:flex;width:100%;margin:2px 0 var(--s3)}
+.seg.full button{flex:1}
+.chart{width:100%;height:150px;display:block;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.chtitle{font-size:12px;color:var(--mut);margin:2px 0 6px}
+.panel table{margin-top:0}
+.panel td{padding:6px 2px;font-size:12.5px}
+.opresets{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:var(--s3)}
+.opresets button{padding:0 6px;font-size:12.5px}
+.opresets button.on{border-color:var(--blue);background:rgba(85,184,232,.13)}
+.pv{color:#cfd6e4;font-size:12.5px;line-height:1.9;margin:6px 0 2px;padding:8px 10px;background:var(--surf);border-right:2px solid var(--gold);border-radius:6px}
+</style>
+</head>
+<body class="lvl-sci">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-disk" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4"/><circle cx="12" cy="12" r="2.4"/></symbol>
+<symbol id="i-lens" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M3 6c5 1 7 4 9 6M21 6c-5 1-7 4-9 6M3 18c5-1 7-4 9-6M21 18c-5-1-7-4-9-6"/></symbol>
+<symbol id="i-dop" viewBox="0 0 24 24"><path d="M2 12c2-5 4-5 6 0s4 5 6 0 4-5 6 0 2 3 2 3"/></symbol>
+<symbol id="i-jet" viewBox="0 0 24 24"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3 3.5 15 0 18M12 3c-3.5 3-3.5 15 0 18"/></symbol>
+<symbol id="i-spin" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v4h-4"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M16 5v14M3 10h5M3 14h5M16 10h5M16 14h5"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-25 12 12)"/><circle cx="12" cy="12" r="1.8"/></symbol>
+<symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></symbol>
+<symbol id="i-ray" viewBox="0 0 24 24"><path d="M3 17c6 0 7-10 18-10"/><circle cx="12" cy="12" r="1.5"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+</defs></svg>
+
+<div id="intro" class="on">
+ <div class="lockup"><img class="logo" alt="لوگوی هندسه‌ی پروین"><span>هندسه‌ی پروین</span><small>تقدیم می‌کند</small></div>
+ <div class="hero">
+  <span class="eyebrow">پروژهٔ تعاملی نسبیت عام</span>
+  <h2>سفر بی‌بازگشت</h2>
+  <p class="lead">از یک کوازار تا درون سیاه‌چالهٔ مرکز کهکشان.</p>
+  <button class="big" id="go">سقوط را شروع کن</button>
+  <div class="ilinks">
+   <button id="lab">فقط آزمایشگاه</button>
+   <button id="sciBtn">چقدر علمی است؟</button>
+   <button id="rm" aria-pressed="false">حالت ملایم</button>
+  </div>
+  <ul class="facts"><li>حدود ۴ دقیقه</li><li>۶ فصل</li><li>گوشی را افقی بگیرید</li><li>صدا فقط موسیقی متن است</li></ul>
+  <p class="warn">هشدار: پایان سفر شامل فلش و اعوجاج تصویر است. در صورت حساسیت نوری «حالت ملایم» را روشن کنید.</p>
+ </div>
+</div>
+<div id="story"><div id="credit" aria-hidden="true"><img class="logo" alt=""><b>هندسه‌ی پروین</b><span>تقدیم می‌کند: سفر بی‌بازگشت</span></div><div id="tele" aria-hidden="true"></div><div id="cap" role="status" aria-live="polite"></div><button id="quit">خروج</button>
+<div id="bar">
+ <button id="pause" aria-label="توقف و ادامه">❚❚</button><button id="prev">فصل قبل</button><button id="next">فصل بعد</button>
+ <input id="seekr" type="range" min="0" max="259.9" step="0.1" value="0" aria-label="زمان سفر">
+ <button id="mute" aria-label="قطع و وصل صدا">صدا: روشن</button>
+ <button id="autoQ2" class="on">کیفیت خودکار</button><span>کیفیت</span><input id="q2" type="range" min="0.2" max="1.5" step="0.05" value="0.6" aria-label="کیفیت"><span id="fps" style="min-width:58px"></span>
+</div></div>
+<div id="end">
+ <h2>دیگر برنگشتید.</h2>
+ <p>از دید کسی که بیرون مانده، شما هیچ‌وقت از افق رد نشدید.<br>تصویرتان کندتر، سرخ‌تر و کم‌نورتر شد تا محو شد.</p>
+ <button class="big" id="again">دوباره سقوط کن</button>
+ <div class="ilinks"><button id="lab2">همین نزدیکی را در آزمایشگاه ببین</button><button id="sciBtn2">چقدر علمی است؟</button></div>
+ <div class="by"><img class="logo" alt=""><span>ساخته‌شده برای کانال هندسه‌ی پروین</span></div>
+</div>
+<div id="sci"><div>
+<h2>چقدر علمی است؟</h2>
+<h3>محاسبه از معادلات</h3>
+<p>مسیر نور در متریک شوارتزشیلد (معادلهٔ ژئودزیک نور) و زاویهٔ انحراف دقیق آن از انتگرال مسیر، مخروط گریز نور از چشمهٔ ساکن، دید ناظر در حال سقوط آزاد از بی‌نهایت در دو سوی افق، انتقال دوپلر و گرانشی قرص، زمان ویژهٔ سقوط، نیروی کشندی، و مدار ذرات جرم‌دار (پتانسیل مؤثر، تقدّم حضیض، کندی زمان). حرکت ستاره روی مدار سهموی نیوتنی با معادلهٔ بارکر حل می‌شود.</p>
+<h3>تقریبی و ساده‌شده</h3>
+<p>سیاه‌چاله‌ها بدون چرخش‌اند، در حالی که سیاه‌چاله‌های واقعی می‌چرخند. رنگ از قانون پلانک در سه طول‌موج به‌دست می‌آید و تقریبی است. قرص نازک با نمایه‌ای شبیه شاکورا–سانیایف و لبهٔ درونی ISCO است و ضریب تصحیح نسبیتی کامل نوویکوف–تورن را ندارد. روشنایی قرص با دمای انتخابی مقیاس نمی‌شود. تغییر شکل ستاره و بقایای آن شبیه‌سازی هیدرودینامیکی نیست و مدار آن نیوتنی است. مدار نیوتنی در تب مدار فقط برای مقایسه رسم می‌شود. ذرهٔ آزمون در صفحهٔ استوایی و بدون اثر واکنش بر سیاه‌چاله است. قرص پس از بلعیدن چنین ستاره‌ای احتمالاً ضخیم و پرباد است.</p>
+<h3>نمایشی</h3>
+<p>بافت آشفتهٔ قرص و فوران، شکل و روشنایی فوران، آسمان پرستاره (فهرست واقعی نیست)، نوردهی هر صحنه، رنگ کهکشان پس‌زمینه، کشیدگی تصویر در لحظهٔ پایان (از روی شدت کشند محاسبه‌شده کنترل می‌شود ولی شکل آن نمایشی است) و صدا. ستارهٔ فصل سوم فرضی است و چنین رویدادی در کمان A* دیده نشده است. سفر پیش از رسیدن به تکینگی قطع می‌شود.</p>
+<h3>داده‌ها</h3>
+<p>کمان A*: جرم ۴٫۲۹۷ میلیون خورشید، فاصله ۸۲۷۷ پارسک (GRAVITY). کوازار 3C 273: انتقال به سرخ ۰٫۱۵۸، جرم ۳ تا ۴ صد میلیون خورشید. شعاع کشندی: R★ (M/M★)^⅓.</p>
+<div class="by"><img class="logo" alt=""><span>ساخته‌شده برای کانال هندسه‌ی پروین</span></div>
+<button class="primary" id="sciX">بستن</button></div></div>
+<div id="wm" aria-hidden="true"><img class="logo" alt=""><span>هندسه‌ی پروین</span></div>
+
+<button class="uiBack" id="uiBack">بازگشت به رابط (Esc)</button><div id="toast" role="status"></div>
+<header class="topbar">
+ <div class="brand">
+  <img class="logo" alt="لوگوی هندسه‌ی پروین">
+  <h1>آزمایشگاه سیاه‌چاله<small>کانال هندسه‌ی پروین</small></h1>
+ </div>
+ <nav class="nav" aria-label="بخش‌های اصلی">
+  <button id="navLab" class="on"><svg class="ic"><use href="#i-flask"/></svg>آزمایشگاه</button>
+  <button id="replay" class="cine"><svg class="ic"><use href="#i-film"/></svg>سفر سینمایی</button>
+  <button id="navCalc"><svg class="ic"><use href="#i-calc"/></svg>محاسبه‌گر</button>
+ </nav>
+ <button id="sciBtn3" class="sp sciB"><svg class="ic"><use href="#i-info"/></svg>چقدر علمی است؟</button>
+</header>
+<div class="subbar" id="subbar">
+ <div class="seg" id="seg" role="tablist" aria-label="نماهای آزمایشگاه">
+  <button data-t="bh" class="on"><svg class="ic"><use href="#i-cube"/></svg>نمای سه‌بعدی</button>
+  <button data-t="light"><svg class="ic"><use href="#i-ray"/></svg>پرتو نور</button>
+  <button data-t="orbit"><svg class="ic"><use href="#i-orbit"/></svg>مدار ذرات</button>
+ </div>
+ <div class="seg" id="lvl" role="group" aria-label="سطح نمایش"><button data-l="simple">ساده</button><button data-l="sci" class="on">علمی</button><button data-l="cine">سینمایی</button></div>
+</div>
+<main>
+<section id="bh" class="sim on">
+  <div class="view"><canvas id="gl" aria-label="نمای سه‌بعدی سیاه‌چاله"></canvas>
+   <div class="ov tl"><div id="hud" class="chip"></div></div>
+   <div class="ov tr"><div class="chip"><span class="dot"></span><b>سیاه‌چالهٔ شوارتزشیلد</b><small>بدون چرخش · زنده</small></div></div>
+   <div class="ov bl"><div id="camInfo" class="chip"></div><div id="physInfo" class="chip"></div></div>
+   <div class="ov br"><div class="chip hint">کشیدن: چرخش · چرخ موس یا دو انگشت: زوم · دو ضربه: بازنشانی دوربین</div></div>
+  </div>
+  <aside class="panel" id="panelBh" aria-label="پنل کنترل">
+   <div class="phead">
+    <button class="grab" id="grab" aria-expanded="false" aria-controls="moreBh"><svg class="ic"><use href="#i-sliders"/></svg><span>کنترل‌ها</span><svg class="ic chev"><use href="#i-chev"/></svg></button>
+    <button id="shot" title="ذخیرهٔ عکس" aria-label="ذخیرهٔ عکس"><svg class="ic"><use href="#i-cam"/></svg><span>عکس</span></button>
+    <button id="share" title="کپی پیوند با تنظیمات فعلی" aria-label="اشتراک پیوند"><svg class="ic"><use href="#i-link"/></svg><span>اشتراک</span></button>
+   </div>
+   <details class="grp phen" open>
+    <summary><svg class="ic"><use href="#i-lens"/></svg>پدیده‌های فیزیکی<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+    <div class="gb">
+     <button class="sw on" id="tDisk" role="switch" aria-checked="true"><svg class="ic"><use href="#i-disk"/></svg><span>قرص برافزایشی</span><i></i></button>
+     <button class="sw on" id="tLens" role="switch" aria-checked="true"><svg class="ic"><use href="#i-lens"/></svg><span>همگرایی گرانشی</span><i></i></button>
+     <button class="sw on" id="tDop" data-adv="1" role="switch" aria-checked="true"><svg class="ic"><use href="#i-dop"/></svg><span>دوپلر و انتقال گرانشی</span><i></i></button>
+     <button class="sw" id="tJet" role="switch" aria-checked="false"><svg class="ic"><use href="#i-jet"/></svg><span>فوران کوازار</span><i></i></button>
+     <button class="sw" id="tGrid" data-adv="1" role="switch" aria-checked="false"><svg class="ic"><use href="#i-grid"/></svg><span>شبکهٔ آسمان</span><i></i></button>
+     <button class="lnk" data-go="light"><span>پرتوهای نور (نمای دوبعدی)</span><svg class="ic"><use href="#i-ray"/></svg></button>
+     <button class="lnk" data-go="orbit"><span>مدار ذرات (نمای دوبعدی)</span><svg class="ic"><use href="#i-orbit"/></svg></button>
+     <button class="mini" data-reset="phen">بازنشانی پدیده‌ها</button>
+    </div>
+   </details>
+   <div class="more" id="moreBh">
+    <details class="grp g-pre">
+     <summary><svg class="ic"><use href="#i-film"/></svg>پیش‌تنظیم‌ها<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb"><div class="presets">
+      <button data-p="cine">سینمایی</button><button data-p="sci">علمی دقیق</button><button data-p="hot">کوازار داغ</button><button data-p="flat">بدون خمش (مقایسه)</button>
+     </div><p class="note">هر پیش‌تنظیم فاصله، زاویه، دما، روشنایی و کلیدهای پدیده‌ها را یک‌جا می‌چیند. با تغییر دستی هر تنظیم، انتخاب پیش‌تنظیم برداشته می‌شود.</p></div>
+    </details>
+    <details class="grp g-view" open>
+     <summary><svg class="ic"><use href="#i-spin"/></svg>کنترل دید<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb">
+      <button class="sw on" id="tSpin" role="switch" aria-checked="true"><svg class="ic"><use href="#i-spin"/></svg><span>گردش خودکار دوربین</span><i></i></button>
+      <button class="sw" id="tTour" role="switch" aria-checked="false"><svg class="ic"><use href="#i-film"/></svg><span>تور سینمایی</span><i></i></button>
+      <div class="row"><label for="dist">فاصلهٔ دوربین (r_s)<em class="tag c">محاسبه</em></label><input id="dist" type="range" min="4" max="60" step="0.1" value="16"><output></output></div>
+      <div class="row"><label for="incl">زاویهٔ دید از صفحه (°)<em class="tag c">محاسبه</em></label><input id="incl" type="range" min="-85" max="85" step="0.5" value="8"><output></output></div>
+      <p class="note">چرخش دوربین: کشیدن روی تصویر. واحد فاصله، شعاع شوارتزشیلد است.</p>
+      <button class="mini" data-reset="view">بازنشانی کنترل دید</button>
+     </div>
+    </details>
+    <details class="grp g-par">
+     <summary><svg class="ic"><use href="#i-sliders"/></svg>پارامترهای شبیه‌سازی<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb">
+      <div class="row"><label for="temp">دمای بیشینهٔ قرص (K)<em class="tag">رنگ</em></label><input id="temp" type="range" min="3000" max="50000" step="100" value="9000"><output></output></div>
+      <div class="row"><label for="outer">شعاع بیرونی قرص (r_s)<em class="tag">مدل</em></label><input id="outer" type="range" min="5" max="18" step="0.5" value="12"><output></output></div>
+      <div class="row"><label for="expo">روشنایی<em class="tag">نمایش</em></label><input id="expo" type="range" min="0.3" max="3" step="0.05" value="1"><output></output></div>
+      <div class="row"><label for="bloom">درخشش (bloom)<em class="tag">نمایش</em></label><input id="bloom" type="range" min="0" max="2" step="0.05" value="0.8"><output></output></div>
+      <div class="row"><label for="qual">کیفیت رندر<em class="tag">عملکرد</em></label><input id="qual" type="range" min="0.2" max="1.5" step="0.05" value="0.6"><output></output></div>
+      <button class="sw on" id="autoQ" role="switch" aria-checked="true"><svg class="ic"><use href="#i-sliders"/></svg><span>کیفیت خودکار (بر پایهٔ FPS)</span><i></i></button>
+      <p class="note">برچسب‌ها: «محاسبه» روی ردیابی پرتو اثر می‌گذارد، «مدل» پارامتر مدل قرص است، «رنگ» و «نمایش» فقط ظاهر را عوض می‌کنند و «عملکرد» هزینهٔ رندر را. دمای قرص رنگ را عوض می‌کند، نه درخشندگی را. برای تایپ مقدار دقیق روی عدد کلیک کنید.</p>
+      <button class="mini" data-reset="par">بازنشانی پارامترها</button>
+     </div>
+    </details>
+    <details class="grp g-help">
+     <summary><svg class="ic"><use href="#i-info"/></svg>راهنمای پدیده‌ها<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb" id="helpList"></div>
+    </details>
+   </div>
+  </aside>
+</section>
+<section id="light" class="sim">
+  <div class="view"><canvas id="lc" aria-label="مسیر پرتو نور"></canvas>
+   <div class="ov tr"><div class="chip"><span class="dot"></span><b>ردیابی پرتو نور</b><small>صفحهٔ استوایی</small></div></div>
+  </div>
+  <aside class="panel static" id="panelLight" aria-label="کنترل پرتو نور">
+    <details class="grp" open>
+     <summary><svg class="ic"><use href="#i-ray"/></svg>منبع و پرتو<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb">
+      <div class="seg full" id="lmode" role="group" aria-label="نوع منبع"><button data-m="par" class="on">پرتوهای موازی</button><button data-m="pt">منبع نقطه‌ای</button></div>
+      <div id="parCtl">
+       <div class="row"><label for="b">پارامتر برخورد b (r_s)</label><input id="b" type="range" min="0" max="7" step="0.001" value="2.7"><output></output></div>
+       <div class="btnrow"><button id="crit">پرش به b بحرانی</button><button id="weakb">میدان ضعیف (b=۶)</button></div>
+      </div>
+      <div id="ptCtl" hidden>
+       <div class="row"><label for="rsrc">فاصلهٔ منبع از مرکز (r_s)</label><input id="rsrc" type="range" min="1.05" max="12" step="0.01" value="3"><output></output></div>
+       <div class="row"><label for="psi">زاویهٔ گسیل از جهت خروج (°)</label><input id="psi" type="range" min="0" max="180" step="0.5" value="90"><output></output></div>
+       <div class="btnrow"><button id="srcPh">روی کرهٔ فوتونی</button><button id="srcNear">نزدیک افق</button></div>
+      </div>
+      <button class="sw on" id="bundle" role="switch" aria-checked="true"><svg class="ic"><use href="#i-ray"/></svg><span>دستهٔ پرتوها</span><i></i></button>
+      <button class="sw" id="tStr" role="switch" aria-checked="false"><svg class="ic"><use href="#i-ray"/></svg><span>مسیر مستقیم (بدون گرانش)</span><i></i></button>
+      <button class="sw on" id="tAnim" role="switch" aria-checked="true"><svg class="ic"><use href="#i-spin"/></svg><span>حرکت فوتون</span><i></i></button>
+      <p class="note">روی نما بکشید: در حالت موازی ارتفاع پرتو (b) و در حالت منبع نقطه‌ای زاویهٔ گسیل تغییر می‌کند.</p>
+     </div>
+    </details>
+    <details class="grp" open>
+     <summary><svg class="ic"><use href="#i-calc"/></svg>اندازه‌ها<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb"><table id="ltbl"></table></div>
+    </details>
+    <details class="grp" open>
+     <summary><svg class="ic"><use href="#i-info"/></svg>نمودار<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb"><div class="chtitle" id="dctitle"></div><canvas id="dc" class="chart" aria-label="نمودار انحراف نور"></canvas></div>
+    </details>
+    <p class="note" id="lnote"></p>
+  </aside>
+</section>
+<section id="orbit" class="sim">
+  <div class="view"><canvas id="oc" aria-label="مدار ذرات"></canvas>
+   <div class="ov tr"><div class="chip"><span class="dot"></span><b>مدار ذرهٔ آزمون</b><small>زمان ویژه</small></div></div>
+  </div>
+  <aside class="panel static" id="panelOrbit" aria-label="کنترل مدار ذرات">
+    <details class="grp" open>
+     <summary><svg class="ic"><use href="#i-orbit"/></svg>پرتاب ذره<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb">
+      <div class="opresets" id="opre">
+       <button data-o="8,1">دایره‌ای پایدار</button><button data-o="10,0.9">گل‌برگی</button>
+       <button data-o="6,0.95">تقدّم شدید</button><button data-o="6,0.7">سقوط</button>
+       <button data-o="2.5,1">دایره‌ای ناپایدار</button><button data-o="8,1.2">مدار کشیده</button>
+      </div>
+      <div class="row"><label for="r0">فاصلهٔ شروع (r_s)</label><input id="r0" type="range" min="1.6" max="20" step="0.1" value="8"><output></output></div>
+      <div class="row"><label for="vf">تکانهٔ زاویه‌ای (نسبت به دایره‌ای)</label><input id="vf" type="range" min="0.5" max="1.3" step="0.005" value="0.93"><output></output></div>
+      <div class="row"><label for="osp">سرعت شبیه‌سازی (×)</label><input id="osp" type="range" min="0.25" max="4" step="0.25" value="1"><output></output></div>
+      <div class="btnrow"><button class="primary" id="launch">پرتاب ذره</button><button id="clear">پاک‌کردن</button></div>
+      <button class="sw" id="tNewt" role="switch" aria-checked="false"><svg class="ic"><use href="#i-orbit"/></svg><span>مدار نیوتنی (مقایسه)</span><i></i></button>
+      <button class="sw on" id="tMark" role="switch" aria-checked="true"><svg class="ic"><use href="#i-disk"/></svg><span>نشانهٔ حضیض‌ها</span><i></i></button>
+      <p class="pv" id="opreview"></p>
+      <p class="note" id="onote">مقدار ۱ یعنی مدار دایره‌ای. کمتر یا بیشتر از آن، مداری گل‌برگی می‌سازد، چون نقطهٔ حضیض می‌چرخد. دایرهٔ سبز آخرین مدار پایدار (۳ برابر شعاع شوارتزشیلد) است. زمان در این نما، زمان ویژهٔ ذره است. روی نما بزنید تا از همان فاصله ذره‌ای پرتاب شود.</p>
+     </div>
+    </details>
+    <details class="grp" open>
+     <summary><svg class="ic"><use href="#i-calc"/></svg>اندازه‌های آخرین ذره<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb">
+      <div class="seg full" id="omass" role="group" aria-label="جرم سیاه‌چاله برای تبدیل زمان"><button data-k="st">سیاه‌چالهٔ ۱۰ خورشیدی</button><button data-k="sg" class="on">کمان A*</button></div>
+      <table id="otbl"></table>
+     </div>
+    </details>
+    <details class="grp" open>
+     <summary><svg class="ic"><use href="#i-info"/></svg>پتانسیل مؤثر<svg class="ic chev"><use href="#i-chev"/></svg></summary>
+     <div class="gb"><div class="chtitle">پیش‌نمایش پرتاب بعدی: ذره تا جایی می‌رود که منحنی به خط E² برسد.</div><canvas id="ec" class="chart" aria-label="نمودار پتانسیل مؤثر"></canvas></div>
+    </details>
+  </aside>
+</section>
+<section id="calc">
+  <div class="scroll">
+    <h2>محاسبه‌گر شوارتزشیلد</h2>
+    <p class="sub">ویژگی‌های سیاه‌چالهٔ بدون چرخش را از جرم و فاصلهٔ ناظر بسنجید.</p>
+    <div class="cgrid">
+     <div>
+      <div id="presets"></div>
+      <div class="row"><label for="mass">جرم (خورشید)</label><input id="mass" type="range" min="0" max="10.5" step="any" value="6.633"><output id="massOut"></output></div>
+      <div class="row"><label for="robs">فاصلهٔ ناظر (r_s)</label><input id="robs" type="range" min="1.001" max="10" step="0.001" value="1.5"><output></output></div>
+      <p class="note">فرمول‌ها برای سیاه‌چالهٔ بدون چرخش (شوارتزشیلد) هستند. سیاه‌چاله‌های واقعی معمولاً می‌چرخند.</p>
+     </div>
+     <table id="tbl"></table>
+    </div>
+    <div class="by"><img class="logo" alt=""><span>هندسه‌ی پروین · آزمایشگاه سیاه‌چاله</span></div>
+  </div>
+</section>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const LOGO='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAQAAAD2e2DtAAAdJElEQVR42u1de5xO19V+ZoaZwWAmhiDuBHUpKhRNKNLgQ10a0sSX8JM04RcUbeILioRWaOKTCFqUqKhLkYoQSShp0NCIT9wSl7hfhmBMGOMy1vfHjMnZl3N993nfc8571v7n3efss/ZlPe++rL322gkEC5SEfOnzRFTEJeRJ3iSgGO4AgM6XBV+jMA2QiAwk4BYIQCKKgwDcBpCAROTjNq5y36YiDYQbuImbAtcSuKYpdSoSAaTgSmFeiSiBYkjGHVwCASiO/KJSaKk4gFuGrVKq8MubcEZJyEAZ5OISxyEZiYVtmoFK2K/J7xrHIRk3dWVTEtfxvXBTcEMjG43QEwghxTMlhk0QAiCkEAAhhQAIKQRASCEAQgoBEFIIgJBCAIQUAiCkEAAhhQAIKQRASCEAQgoBEFIIgJBCAIQUAiCkEAAeoUoYHIowXgGQhOk4hlnoHgox/gBQHINxDr9GMoBBoRAjIf9ZBZfCEIxFmuZJQ43pdEiB7gGqYDqy8SojfmBcKEbnVMw3Ja2FqfiF9E2DUIxB7wFqYRWO6Ih/LrqFYgxyD1AOk/ErnXcL8TKOhkIMLgCKYxJe1Hn3Jl7BxVCAQQbAU3gLpSXPL2M6pkqPpIYUGABUwhK0k755GRNCsQUdADMwRPr8rxiM3FBowQZAVyyRdvwLMAnfKMojFZVQA9VQGqkojxQkogyKAbiGb5GLW8jBIXyNb+NhmPEWANLwtnSxNxfjcTZC3pXRDE3wQ9REA06RpE8ncRbbsRpf4HJQAeAlVXBv/F2il9iKZ/BVBFyrow+6oinSIyrbJWzBKvwneEpn7wBgjmS1n4fH8Q+H/BqjE3rix4r7uAN4D5uxPgSAWmqIf6COpON/1gGvTLTFL9ALJVwsbzb+jqX4ZyAQQLEPI0mkLGpqm08KDaLPKHqUTa9TG4K/Q+x7gI/wM+HZWxhqk0sdvICBNrv7m/gKV5GLK7iBYiiGEkhBOqqivC0uOzAR74dDgNNx+l/C5Ow0emCnLS6P4AU8bDHtN/gU/8Ex7MZZAwd2yUhFJurhfjRDB1Qz5boPMzFf44gtHAIshX6SbnWJLQ7JNIYOWuisD9IiGkhNKcFROROoNU2izaa5TKIy/hsCYpf1GEkT9rfxfXEaT7dNBT+BmlGKohKnUk961yTHqVQuBICVsFxoulNUwfLXDWi6oRhu0GIaQCVdKnsXWmuY+4QQAGbhc6HRttn4OsOw+VfQQ1GoQRo9Srt0y3CauoUA0AtJdEhosPE2ebwkbfYvaShlRLUuDWmpLgjW+2NGEP0sRfG3c8DlMMdjPrWIURNWoQW6IBgRAoCfRu0WGqmBI079i77fT49TYoybsTwt1IHAAaoVAuB7Td0lYays6hhK5+gcjfZQ89bUXSFMCAEAApWkM1zDrPS7GlUITXS0EluoYgiAPVyjLAqc+AvCeJ1+4BFLXydSP6oSRADs4JpjXkDFX9APHJZCYKzpl53pOyIiah80AKzmmmJdgMWvr+ck2mj4zQhNyu5B2g2chhFM/B08afnbivgxqqIaqiIdaSiFJCTiCnbjEI5iGy54eJOlAlbiQYmRWXOdUnfARi6+KRibQS9w/4Jdlr6qRs/TGso20bwfofnU3MP9wItSNXUjadpylMulfCgIQ0AbrlIXKcn0m0G015Zhxmka5lkI1JfOB7rpLCR5au53AFQQqlTTRKEySdAVWKNL9LRnQTBfUt4x0pQthXRN/A2A/Vx12hp2+qsiNNFaE+WdAOvheUlpX5em7MSlukzF/QsAfsu2n0HaiUqs9G5RS49C4GFJaedIUw7jUu3xKwAe4iqyXDdlWzphKtrLdJi20gbaSHvovGHKPh6FQEuJ+coCacq50dSZuMW4OF21OPcfbSDMi7SIhlAbShN2FR6hqbqw6elRCNSkC0JZ/yxNuYVL9Yz/ALCEqcBtQYQFIV2yO1hAx2giNbSwHy/fhWvsUQgUl5jCvClNeZRLVc5fAOjKFb+zNFVmoeKTp6W2VsDlabGER13PrglE49LR0uUjr/HwEQASudFugY7i44JEcG9TpoMcHxX45FIZAj1Le2hgxPUZRkssaC+sB9Gi8AVJqn6WBgtPAoC1kDmvoyG4LjTD1gi67up0juN2gtYU/tpBlSKozdxCHipbaIVQ90EWUnXxBwCacsVuIbULPCc0weMR5ptMRwymk9Mdcv24iMMHSltpmVDCTpJUbE+a4w8AsKrPZdI027nK55hoCK2FBgYAcDIQNKYshsdspe0k2g+J/VQHLsUs7wPgeW72nyxJM42r1sfK5rj9dMQ/3hG3jgKfZ5W21VcWJnpvc2kaehsAKZRv2q03FOz43dQ+EhEtdsyts8DrCYVlzaRbHPdPJKlYfcpn3gYAq9DdKU1zhtPfq+6DxJV2JNyec3WHrqoFrUCfCI7PRRkAmRYMvt9gUhxWLv40ybmDRhFx3CDwU3nkrLEFPeZWbvPbswBYbMHok53XVlAOgHmSIWBTRBzXSJarKks8TuBfzmRyO9ibAOCxnCbd8jU3i4gkdNCZBDZ1zLG2lN8AVy0mvxRSzOGm1sW9CAB2N3+uTqqpRSnecWFVe1QHAO8q7VGIblN5peU+zfF/UUiRw7yf5j0A8OqfTEPVaj7dUKpcLQhDDfQAzqZuxXX5fay05OUE/vyJp/7c+7JeA8BSWwqLNEcafzNh3TAAwHpFawCXRmJBwHuFFFkW9hBjBoAWXAeZ4kL37kQDEOkhVGP7xJpKy79ScDhjrJMo5SUAzLR5AkZ9qC384x/hntjX5Q8QfJjYOeZhN5QULIYqcym+YN5O8Q4A+JEyFv//1ZKl1PQI+4BjAoB4E+/eSuswTDhSyr7vzr1P9goAWP3fqhiIv5HU1i6Ne7rQFs9u3NfNCFRF2HJWW4/dJvOMc+rdT6godo7QUNEOO3TGxyU21ibGPLcXPn2d49hLaT0eEE4RGW21nfYGAHoxhToaA/Hzu3bPF72p59hVQzUdo7YUl021ePP4KYZ/toe9AIANbm5VWAqfcGeE5AYd9nRobzLfndO8GcWJaIji2pww1KiOUq2NiLzA+czBjOiLv4Wh6Qd/OmGURavGfAODrYvMu3zFHoq6Gc5ceBd5dWINgIdN7VvdDot1/6syC6ULlnj25po5yVA9NEZxjfhTAdUNLImmxBoAMwyKGo2Qabpb3sOC+aXxBHCm8P6G4VQt0tDS8ExVV7VzLpUWgKdj8P9/zeT/L5qgXDLlWctEIcPDnmi44lptNDzocl7llnqkJmAu7VE5AiDRUGmap20cUhWXerJDbRVd1gfUN3Sp85pKJ3SRFbSH6kWJzfATi/rxHFs+Sm5ZsFqYL1ETqQwfGOwOtlKpDYismGwzpEYdAKyiZ63lXb2OBjwHWRow6nIcVfd+jQ3PBV207HXBZQAcZJyiRn8AOGdZrObWt/JBZaJuOtZS77rL2g3WtHWyBT8DUQBAElOMd6Iu/p42rH8XWjw8yu8qVrGceyfFtWtvYIbWxsLUNwoAaBLx2ZvIwlob/wN+G0dvy2qFxUFFnFksVF6/0wY3KpxWZfesbgoYbbfNKTZdsS63cOI+xdZWzzTOh4nqGvLbw/V1VyqjYgOA2YyWPdr//3Y2d8ebWdgYmszdOGTMsbUy22NrEB+hO0Dsdp5LYgQ+Ju/T/D4UdU+cP2Ji/8FNk/S7sJeJj5KkYW8rnGHC8TPudvH/UlzDG1jKxP+bqa+WfogEp5lEAoDPNL//FXUAdOHcz5rTJCaWiiHc+0dRirvN2MzJ6mbue9U0g4N85aLfV7HL4O8QJQD8AS2wrPD3tqgDoAkTswLAZdwl8C9x79mbipdauAhyNRNrhpKK67gNp5n4LzW/32PedI+dr+CGtMyNY8s2N4GsKaGmGLhsrcS96+DAbES9d98hUrskUVW0PbZWwQ1iPAW0qoTiD2BoD6dOdeSN45TJiZ5IQ12Djek8FVYJiUq6qv1RHwDYu4K/tPjVRcxm4rU1XWd/5s1UixzXMbH2yut5EFeZeGediWAiWkV/DhBLqqc7HTW7u4ClsUW3j1dgnv/FIr+1TOynLtSUXQl01Pzew7x5IL4AUJ2JWb9t/DA+ZOIt0QAA8Bvm6UqctcjvOLeyqKi8pit1e74NSsBH/gxZjo98PCA9OZxteVvJeJupt/Ka8sduvjcAqanCqbRfe4B7mNh5G19+zimEeiIDrVBW8+Qb7vIWsz5FS3WU1/QWvmLi7Yp+HcW3mueNkBI/Q0AiijHxb219/TIXH8Gsr8FNFM3oKBN70IXasmP9z5gbiLRUI34AUIKJXbH59QpuZv07/JqJz7LFjZ1/NHShth/qjvWfMm9qxQ8AinE6c7tk9B//C3Jt8TprMDSpoS1M7H4kF/0+EPnw49c5gJbsb4T8weDdPJu82CEgHanK6/c1t+nUQjNb0VLFeAWA/asPs3U3j07a0CkU0BEufq8LNTzIxKoV/dofrz0AcfNk+zRO5/kU25y+NVyfqCH2Csm6Rb/OMM+bxA8Abkdch6PYoTMDsEuXDSeoaoi1tsgs+nWHmYFUix8A3GFiSY54/I/k2VxutLW2Tr/GxNNcqO8pJlaJ0VlooZcaLwDIU1CHTRIF8uuOOF1kYiVdqC+rbGqg+X08UvD5dRKoNQDLcGgQ9TsuvgFfK+iP0l2o7TndWQb75r74AcBlZgi43xGPD5DNxKc7LEu+65PAqzpzAH52cE/8AIA1larhkMt4ze9L3NaudboU4aLUnG4wyq4kzYqfVUOlxg8A2GlRU4dc3tSsJyYrKlm+K/U9oTPM5ESqg/ArAFj9W0vHfGZJftml4lGo70mdpeZ3zPOU+AEAu4qv55jPmKL1f64iANxxpb5Xdbp6Vgvxg/gBAKsEbeS4HlfxLgD5MRGrxG5N5Uah9t/PM9hpbK34AcBhLp7pmNMCAH/l1vKRUI4r9U2wNM8oHj8AuMrNvX/gmNO/YN0GWE6lmdg1V+qbrAOH2wZ9UaABwM+Ln3TM5wo6YV9EJakYhSGghG7ptXQ7ngDA2sn8JAJOH0VYksQoDAHsfsdNdctO/wLgn0ysfsxqwuvfT7uSC9u55+n0OEnxBIBNXPyhGJWjHvffPO9KLuwWk3b+c103VcABcIs7ETw0RuWoz8ROuZRLWd0h4LbuVDHgAODP5f0iRqWowsT2uZRLhi4ArsfnMhAA3ufifWJSCvZA6FaXctEuNS8z474WADfiCwD7cIyJj4pJKRowsZOu5FGZiWXpprsWXwDgD042d2YVFyFVZWI7XMmjORM7oLtATIw3APBunIZEvQS8Je7xKPQAu7nJcEQ6AX8D4DjnGuLpqJfgESa205GJujm1ZmKsIbp29zE13gDA2/Hfg75Rzr8DE1vmUi6sjuOIIMGb2Id1eN+JUUsC+RwBnAnWdqeuUhxSNrNCf9ClVUAusxdQmTEEm46kiHQg5Pcw06bLWJWhtQ131c5DHSaPXLXc/X82kLfln+tSPnU4lQ/A+wbd4FLO7dxcZ/gfAN/gYyZeDQNdyKU6DuEkenFPWdeSq1yqYRdXVU3k/8B3xHlqrlWWXiOxzMCjf02X6neZyaW9Wu5BAABoV0TXRJuH8cwdPS2lt5K6dWluLTfuDA8aAHjPX9YcvVoNFQXuL0ncxE50qW4jmVx2qOZfDEGgz/EWpwVci3QnWyNSelN48gdUFUy/VrtUt35MbL1q9v7XA9ylPO5YxD8Zr5rOKcmSpd1VzjRUFWXiAhNvgc/DVYCcnhV0dOOU8M3HAgupFrhUqyc5kH+uPAcKTtgkjNVdXZpkitTUpTqxl8e9pj6H4AwBQLrgrgW4j/Oj45R2Gt7Jkc1Z7KiiCtzef2vbLqziaAgAsiU2QSc4gw2n1Bz/NoReWVdq9Ecmdka9+IMFAGAF/iRM4fZxZpt2qKlG0dyG0ziytMiVHu0pJj7HlTajoIWdkhG6WQTahRzqU/RkncEsYLjymkyzeNtpqAji3KuflojH/s3mpei25gbBu7cLbTaAQC/FNWFpkzvtFTwAgNKZ23Tu0nRbPBLoGPf9q4VvthlAoJLCWjzF8e4RAsB6qMzd63v3P1Tf4vfNuMugtFs9LxkA4JzCOhyOiq1BQAEASqLtUhEttzCSviL57u4dIml0w1AfsFZR+TtxfOeFALAfNuoIaabBbdsD6Lzki+83et4zVQmNUlL2IxzXOiEAnITXdMV0iH5PbamKZsrXmt6gE9K07xSlakVWqHXE5e7PcVznXhv5QROYiAk4hvmOvu2Pt002cS4iGWW4W4O1dEjjnfsc54jtutRxw3lUjvDU/i1ul/YBG/eiBU4PMKHwX1Db4fc1hemUHTqkuzNPRFSKu2/0Lm2MqMavRmcB6IchoI3merhsauOYzwyH4j9GCUU8qgpvBxMI9IXimUA9gVfD+ARACi3nGmJLRFdcb7Qt/ncYDru5t6cKn1fR+bqdw5J+xvFZ6m47e1X8PThTyEgGgbvhEVpvWfh7qRPz7XwhReOidw9LOeQqmf4RlYtHAAyWNGhnJZwr0UjabyL8jdST++o5Ic2fmfe/l/JZb7t0JQUeo91ua28CoInQEIt003ammVTKJv+y1J9m0EGNtp/oNh2m+fQUpQipuwuluSik2SGFwBCb5VrFfX/U/bb26hAwkGuKW1RZR5QF3e0SGu5IWVKemlJLak4VdVO0srTSr6TTm9jZwXtc+LpF/AIANJtrDLlB9GZLvYTz0EIi1BekKftJAbDLRq/E05xotLOfjntsE1L0Zt43Ul6ChhKRfqyber4UAhMs5vW56TATdwAoLzTmeWrO7Nhrt30/UZ5/W4k4vzL8Qj69tLIHOVn4qlsIAHkH3Lfo7TxXLIDvhi6SvC9RqskaQ0YXTPN6VPhmdbTa2OuK4IGSBl1NGcJxsEOK8x0lFaX5mvy30u+m2tT9XZWsReJ2N3CEpEFv00huzHxcYY51aa9UjD9xeDrBbH6SrWt9EAKAQKCxpnq7GxqdfaRhkk4eVq0Kk+i65Ovduuk/EtIOi2br+mNf/0UTAKiyw3lSalBKRIJu0Ch0l3KYLE27SEj3QXTb1i+mHa0EI01+cfakbX2gNiTTIDqu7ODXUotcZglpcqLdsn6y7xlmOhTsovG2d+EyqC+9a8BzP2U4KOspCafzXJrxEWoO49AkLIO+tLSXt5umUidqYNAnJFFt6kmzdXT4WvtBNUad4uHOl6JwsiAgJmEs7bJ1T2gWjiALJ5CHBBBSUQ6VUQOlUd7SwfCn8DfH5ZyNQZKnbfEpAGCk5KbyF7mzgNEhn5l5dqdo0SpKi7CsWRKu1ylBZ2k7PjYt6rce4FZUnNpsxXMKrn5oIfXpNw/HMEny9FcxalFf/f/f5v41H1EVmiCdcDmnzQpt8F63mOei2LWpv1cB1QrfNKXX6GjEos+mhUUcVYWLFvKdFstW9Y/46wsNN5JLUY360xpHor9Is6mLK6VubZr39Ni2q1/mAOk4wx3COKDr+6MRqqMjGqE57jHhehy78CE+5C6jV0vvcI7eWJqE38W2Yf0CgNPcrRnWvP+kohTq4j6URelCXyh3kI/ryMIZZOGCMk+CxmW4rvvul67dMGCZ/OEocqcg/tGWnD/lIc/Qt080qBGuCreLFlA3rI1903q/B0jF18JlUOvQ1RfA7YKX0UL3bRJz3UvMDl56mzJwQBD/AR+Ivzqm4AzWGYgfeMULBfV2D9AEnwkXIV1DaXi50BXwBAZxNwrrnUwuHU89QE3bX4zG/0nuwfqpZ8WfgSHYjiz8ryXxA2no7YFSR2m92Y6IlttI301HsdPRgxqKmtSJXjd0HqVHR2Jf+mhlVOBa5TL1s5C2M22N0CzL/ZBKDegJGk3zDcxItLSTBkrPJ3eKdU2iMwfQroXPYiJm66Z7Bq/o+N3NQ0N8E7OOsg0exHdIQxVURAbq2bqk9gsMLtwWOi9sQ+9F46ANAWk0WTilJx56XkqPUR0qTiUpiZKpGnWmcYbGHgc1/nyiHxId7y98TA+ZHB/rGawhoCflEtEZ7mmPCLdpVsa4o0xwVOpZVMuCqdi24AAgmebo+rXo7Vj4ufSoB8b8XFtl3k5PU5KUT1eHR8d8AIAUOsNUawD3vpYjZ03LKNETk76Llkp7nd6jfibWyeKhk7eDAoBbXMUqCGmm2hL+Dodevt0IWYYlPUEr6BmLtgQ9Jd9nBmMI6GzBv0Ud7kinHn1ArTy11r97R2A+XacsOk57aQ1NouHUg8rrdPb6YY9Q29lBmQSOt+TXqzpNpAM6gr9FH9HQWP4jdEI5ak71IzYTLQh9JfUuGxQ9wGr8nIn/TdccogyaoTHSUQaJAPJwCaewT4Epph/oAjK5JxMV3XHmAT3Ad4qOVgQ5jDL0SOpzTWBD7OWeTMDLCElLyRJbpPL4Nhi7gfvQVwDA0FDmDJXANe7JttiI363dQNFPxtNhx18UBjP+CQvOIgRuN1A8+PxEKHoCVeYunY/p+O/ubuAq9OKe3D0YGb/UC6uEZ1/hB0E1CdshWMTdj8NxK/zyWI6fCk+34KHgmoT9DFe5J1+jTpyK/1mcl4h/cazF77ZRaFWcEJ41ihNlj7YVFqCj5LknzgW4axR6Eg8Iz/Y6MA/1Mw3FCYn4r6GdgfjrIsHfy0BtaCbRfDeOkzl/Lx2vY7so3eCrrkR0xDCFz4xC27lytZrXQwddE7exlraLvyu6qzQAVsHtJc3QPcDC7y14Or9Lpxl312IYrkl7xsQzsa/MwmWul/sHUvh9DVxVzDD5lneImeW+z+DoNYysF/h9oESfTiPpnK7wj5veZyDeWXw5IueXnvMQ0s5FJ6+xDu1oi6GFk5kPsBT6RHJzWWJwhoCC0FjqiTPN16JPphd17hz+/vYwM2vBroIVBdH56LRL9M/RiQujPObwhJ+6/CckWzv8gRbzw1/jpKBJik4tYnHIQmYP+IqvRN+cxkm6bHHUN1/pVKDtki/nRK8usWnADZJKf+SREwDGSq3f0ia6aunS6cccro2I+gTBHsAsyFwl51B7jwq+FY2hzcK5Bz3aRL0tcZW7kewc3brFzkPIY1gqeboQAzyhwa+AyrgPP0QNNDN088LTPMzCLgvp2mKJ4PgKOI72rrqsi/puoDFVxKeS7eGT6I7dSvP5AI1xApdxHFeQh+9wG9dwBfnIRgII+SiJDNxBJtJRBjVQAxVwL+eT0AptxUysxE1L4HoTj0me/12wpgzEZpBxWKzkzl2jkOm6X/GNNMTGHd9ddbg8GyybQOvhCZ3lU21F/Eu5KPqtNIzK25pEbtKZMtaOVft7Yz19wMY1S3ZDmguCv0TzqI8t0YNAb+hwmxTL1vfKPHu8znHrxyLmXEmh4HNoDT3t6OTicJ0D5pdjvTHunaVWSx2//3tsXwPFq2ojF/sumkRdHR9ZHUs3dDgvj327e8tR5AKdReC7GIv9jrl2RF9kohjuRUMdr708ncUBnMHX2IMTOIIcxzlnYhB+i7LSd9fRF+/Hvsm95im0Md5CW+mbv2EEziuwgUxDMoohGWlIQ2mUQQbykItDyEEeCDeRZ2kpZ8UU9DWDZd00/MYjLe5BvVsP3S5zlYd8hhiFToabRGsVXkoToDmANpTRuJsiwemEl+0J69M8umwg/L1eK713m7IeLddtxtM0JaZ+A+VhIO03nEweVXrHeeABAAK15i6JZ11Ieamkg0xWEln0jDfb2Nv3BfwbD+DnOieJ5nmqpEZH3r7EANzrsfJ6dhUgp94Ygx9xz0ogz0MlLCm4fCig9XgD6z3dtr6xwmnJmJGs8Fz5eDeYp2gUVfV+u/rLCq8qvVpoltHKc2VbpBH+PGrplzb13+3hwHB04JzReYGew59wGJ9iOT6EjxrVjwDwKpXHBf8VOgRAnFNi2AQhAEIKARBSCICQQgCEFAIgpBAAIYUACCkEQEghAEIKARBSCICQQgCEFAIgpBAAIYUACCkEQEjBov8HQjCy+XdK2HUAAAAASUVORK5CYII=';
+const fa=(x,d=2)=>Number(x).toLocaleString('fa-IR',{maximumFractionDigits:d});
+let RM=matchMedia('(prefers-reduced-motion: reduce)').matches,MUTE=false,AUTO=true;
+let lastLab='bh';
+function showSec(id){
+ if(id!=='calc')lastLab=id;
+ document.querySelectorAll('section').forEach(x=>x.classList.toggle('on',x.id===id));
+ document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.t===id));
+ $('navLab').classList.toggle('on',id!=='calc');$('navCalc').classList.toggle('on',id==='calc');
+ $('subbar').classList.toggle('hide',id==='calc');$('lvl').style.display=id==='bh'?'':'none';
+ drawLight();drawEff()}
+document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>showSec(b.dataset.t));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showSec(b.dataset.go));
+$('navLab').onclick=()=>showSec(lastLab);$('navCalc').onclick=()=>showSec('calc');
+$('grab').onclick=()=>{const o=$('panelBh').classList.toggle('open');$('grab').setAttribute('aria-expanded',o)};
+const setSw=(id,on)=>{$(id).classList.toggle('on',!!on);$(id).setAttribute('aria-checked',!!on);document.querySelectorAll('.presets button.on').forEach(b=>b.classList.remove('on'))};
+const outs=()=>document.querySelectorAll('.row input[type=range]').forEach(i=>{const o=i.nextElementSibling;if(i.id!=='mass'&&o&&!o.querySelector('input'))o.textContent=fa(i.value,i.id==='b'?3:2)});
+document.addEventListener('input',outs);outs();
+
+/* ───── فیزیک خالص (بدون DOM) — واحد طول: شعاع شوارتزشیلد ───── */
+const Phys=(()=>{
+ const c=299792458,rsPerSun=2953.25,BC=1.5*Math.sqrt(3);
+ const rs=M=>rsPerSun*M;
+ return{c,BC,rs,
+  isco:M=>3*rs(M),
+  iscoPeriod:M=>2*Math.PI*Math.sqrt(54)*rs(M)/c,
+  tidalG:(M,L=1.8)=>c*c*L/rs(M)**2/9.80665,
+  tauHorizon:M=>2/3*rs(M)/c,
+  parabolicSpeed:r=>Math.sqrt(1/r),
+  hawking:M=>6.17e-8/M};
+})();
+const BC=Phys.BC;
+
+/* ───── نمای سه‌بعدی ───── */
+const cv=$('gl'),gl=cv.getContext('webgl2',{antialias:false});
+const S={jet:0,disk:1,dop:1,lens:1,grid:0,spin:1,tour:0,yaw:0.6,shot:0};
+const VS=`#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}`;
+const SCENE=`#version 300 es
+precision highp float;
+out vec4 o;
+uniform vec2 res;uniform float time,zoom,temp,outer,beta,fall,diskAmt,jet;
+uniform vec3 cam,fwd,starPos,starVel;uniform vec4 star,deb; /* star: radius, stretch, amount, temperature — deb: rp, fc, halfF, amount */
+uniform float debW;
+uniform int disk,dop,lens,grid,steps;
+float hash(vec3 p){p=fract(p*.3183099+vec3(.1,.2,.3));p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float noise(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
+ return mix(mix(mix(hash(i),hash(i+vec3(1,0,0)),f.x),mix(hash(i+vec3(0,1,0)),hash(i+vec3(1,1,0)),f.x),f.y),
+            mix(mix(hash(i+vec3(0,0,1)),hash(i+vec3(1,0,1)),f.x),mix(hash(i+vec3(0,1,1)),hash(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float fbm(vec3 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*noise(p);p*=2.13;a*=.5;}return s;}
+/* قانون پلانک در سه طول موج (میکرومتر)، تراز سفیدی روی خورشید */
+float pl(float l,float T){return 1./(l*l*l*l*l*(exp(14388./(l*max(T,900.)))-1.));}
+vec3 planck(float T){return vec3(pl(.61,T),pl(.55,T),pl(.465,T));}
+vec3 light(float T,float Tref){return planck(T)/planck(5772.)*(pl(.55,5772.)/pl(.55,Tref));}
+vec3 sky(vec3 d,float G){
+ vec3 n=normalize(vec3(.35,.85,.4));float band=exp(-pow(dot(d,n)*3.2,2.));
+ float neb=fbm(d*4.);
+ vec3 c=vec3(.002,.003,.007)+band*neb*neb*vec3(.16,.12,.2)+band*pow(fbm(d*11.),3.)*vec3(.25,.18,.12);
+ c*=clamp(G*G*G,0.,4.);
+ for(int k=0;k<3;k++){
+  float sc=40.+float(k)*55.;vec3 p=d*sc,i=floor(p);
+  float h=hash(i+float(k)*7.);
+  if(h>.93){vec3 j=vec3(hash(i+1.),hash(i+2.),hash(i+3.))*.5+.25;
+   float r=length(p-i-j);float T=3000.+hash(i+4.)*11000.;
+   c+=min(light(T*G,T),vec3(8.))*smoothstep(.18,0.,r)*(.3+pow(hash(i+5.),8.)*6.);}
+ }
+ if(grid==1){float th=asin(clamp(d.y,-1.,1.)),ph=atan(d.z,d.x);
+  c+=max(smoothstep(.95,1.,cos(th*18.)),smoothstep(.95,1.,cos(ph*18.)))*vec3(.05,.35,.45);}
+ return c;}
+float streak(float r,float a,float t){float q=a-sqrt(.5/(r*r*r))*t*3.;return fbm(vec3(cos(q)*2.5,sin(q)*2.5,r*2.4));}
+/* قرص نازک (نمایهٔ شاکورا–سانیایف با لبهٔ ISCO)، دوپلر و انتقال گرانشی دقیق */
+vec4 diskColor(vec3 h,float Ly,float G){
+ float r=length(h.xz);if(r<3.||r>outer)return vec4(0);
+ float a=atan(h.z,h.x),T=12.,f=fract(time/T),f2=fract(f+.5);
+ float n=mix(streak(r,a,f*T),streak(r,a+2.,f2*T),abs(2.*f-1.));
+ float prof=pow(r,-.75)*pow(max(1.-sqrt(3./r),0.),.25)/.214;
+ float g=1.;
+ if(dop==1)g=sqrt(1.-1.5/r)/max(1.-sqrt(.5/(r*r*r))*Ly,.05)*G;
+ vec3 col=light(temp*prof*g*(.9+.2*n),temp)*(.45+1.1*n)*1.3;
+ float dens=smoothstep(3.,3.15,r)*smoothstep(outer,outer*.65,r)*(.5+.8*n);
+ return vec4(min(col,vec3(30.)),clamp(dens,0.,.97));}
+float doppler(vec3 vel,vec3 ray){float b2=min(dot(vel,vel),.8);return sqrt(1.-b2)/(1.-dot(vel,-normalize(ray)));}
+/* بقایای ستاره روی مدار سهموی کپلری؛ سرعت: sqrt(GM/p) با p=2·rp و GM=0.5 */
+vec3 debrisGlow(vec3 q,vec3 ray,float G){
+ float R=length(q.xz),f=atan(q.z,q.x);
+ float u=(f-deb.y)/max(deb.z,1e-3);if(abs(u)>1.)return vec3(0);
+ float c=cos(f*.5);float d=(R-deb.x/max(c*c,.02))*c;
+ float w=debW*(1.+.8*abs(u));
+ float e=exp(-(d*d+q.y*q.y)/(w*w));if(e<.01)return vec3(0);
+ vec3 vel=vec3(-sin(f),0,cos(f)+1.)*sqrt(.25/deb.x);
+ float T=13000.+9000.*(1.-abs(u));
+ return light(T*doppler(vel,ray)*G,16000.)*e*(1.-u*u)*(.5+fbm(q*3.))*deb.w;}
+/* فوران دوطرفه با پرتوافکنی نسبیتی: β=۰٫۹۵ */
+vec3 jetGlow(vec3 q,vec3 ray){
+ float h=abs(q.y);if(h<1.4||h>170.)return vec3(0);
+ float w=.35+.32*pow(h,.66);float x=length(q.xz)/w;if(x>2.6)return vec3(0);
+ float mu=dot(vec3(0,sign(q.y),0),-normalize(ray));
+ float D=sqrt(1.-.9025)/(1.-.95*mu);
+ float knots=.35+1.5*pow(fbm(vec3(q.x/w*2.,(h-time*9.)*.11,q.z/w*2.)),2.)*2.;
+ return vec3(.38,.55,1.)*exp(-x*x*1.6)*knots*min(pow(D,2.7),12.)*.9/(w*w+1.)*smoothstep(170.,60.,h)*smoothstep(1.4,4.,h)*jet*14.;}
+void main(){
+ vec2 uv=(gl_FragCoord.xy-.5*res)/min(res.x,res.y);
+ vec3 p=cam,rt=normalize(cross(fwd,vec3(0,1,0))),up=cross(rt,fwd);
+ vec3 n=normalize(fwd*zoom+uv.x*rt+uv.y*up);
+ float rc=length(p);vec3 er=p/rc;
+ float par=dot(n,-er);vec3 perp=n+er*par;float sp=length(perp);vec3 et=perp/max(sp,1e-5);
+ float st=sqrt(max(1.-1./rc,.02));
+ float vr=-par,vt=sp/st,G=1./st;
+ if(fall>0.){
+  float E=1.-beta*par;
+  if(fall<1.){E=mix(st,E,fall);vr=mix(-par,(beta-par)/max(1.-beta*par,.02),fall);vt=mix(sp/st,sp/max(1.-beta*par,.02),fall);G=mix(1./st,1./max(1.-beta*par,.02),fall);}
+  else{if(E<.02){o=vec4(0,0,0,1);return;}vr=(beta-par)/E;vt=sp/E;G=1./E;}
+ }
+ vec3 v=er*vr+et*vt;
+ if(lens==0){v=n;G=1.;}
+ vec3 L=cross(p,v);float h2=dot(L,L),Ly=L.y;
+ vec3 col=vec3(0);float trans=1.;bool captured=false,done=false;
+ float far=max(rc,outer)+8.;if(jet>0.)far=max(far,180.);if(star.z>0.||deb.w>0.)far=max(far,140.);
+ float R=star.x;vec3 sax=star.z>0.?normalize(starPos):vec3(1,0,0);
+ for(int i=0;i<700;i++){
+  if(done||i>=steps)break;
+  float r=length(p);
+  float dt=clamp(max((r-.8)*(16./float(steps)),min(.04*r,.04)),.004,max(1.5,r*.07));
+  if(r>1.1&&r<2.6&&rc>2.6)dt=min(dt,.06);
+  if(lens==0)dt=min(dt,1.);
+  if(deb.w>0.&&abs(p.y)<3.&&r>8.&&r<130.)dt=min(dt,max(.35,abs(p.y)*.4));
+  if(jet>0.){float h=abs(p.y),w=.35+.32*pow(h,.66),x=length(p.xz);if(x<3.*w&&h<170.)dt=min(dt,max(.3,w*.5));}
+  if(star.z>0.){float ds=length(p-starPos)-R*3.;dt=min(dt,max(ds,R*.35));}
+  vec3 q;
+  if(lens==1){float r2=r*r;v+=-1.5*h2*p/(r2*r2*r)*dt*.5;q=p+v*dt;v+=-1.5*h2*q/pow(length(q),5.)*dt*.5;}
+  else q=p+v*dt;
+  float r1=length(q);
+  if(star.z>0.){
+   vec3 a=p-starPos,b=q-starPos;float k=1.+star.y,k2=sqrt(k);
+   a=a*k2+sax*dot(a,sax)*(1./k-k2);b=b*k2+sax*dot(b,sax)*(1./k-k2);
+   vec3 d=b-a;float A=dot(d,d),B=dot(a,d),C=dot(a,a)-R*R,D=B*B-A*C;
+   if(D>0.){float s=(-B-sqrt(D))/A;
+    if(s>=0.&&s<=1.){vec3 nh=normalize(a+d*s);float mu=clamp(dot(nh,-normalize(d)),0.,1.);
+     float g=doppler(starVel,v)*G,tex=.9+.2*fbm(nh*9.+time*.15);
+     vec3 sc=light(star.w*g*(.94+.06*mu)*tex,star.w)*(1.-.4*(1.-mu))*1.25;
+     col+=trans*sc*star.z;trans*=1.-star.z;if(trans<.02)break;}}
+   float near=length(mix(p,q,.5)-starPos)/R;
+   if(near<3.&&near>1.)col+=trans*vec3(.35,.5,1.)*exp(-(near-1.)*3.)*length(q-p)/R*.12*star.z;
+  }
+  if(deb.w>0.&&abs(q.y)<3.)col+=trans*debrisGlow(q,v,G)*length(q-p)*.9;
+  if(jet>0.)col+=trans*jetGlow(q,v)*length(q-p)*.22;
+  if(disk==1&&diskAmt>0.&&p.y*q.y<0.){vec4 d=diskColor(mix(p,q,p.y/(p.y-q.y)),Ly,G);
+   d.a*=diskAmt;col+=trans*d.rgb*d.a;trans*=1.-d.a;if(trans<.02)break;}
+  p=q;
+  if(r1<1.01&&r1<r){captured=true;break;}
+  if(r1<.02){captured=true;break;}
+  if(r1>far&&dot(p,v)>0.){done=true;break;}
+  if(i==steps-1&&r1<3.&&rc>3.)captured=true;
+ }
+ if(!captured)col+=trans*sky(normalize(v),G);
+ o=vec4(col,1);}`;
+const BLUR=`#version 300 es
+precision highp float;out vec4 o;uniform sampler2D t;uniform vec2 res;uniform float th;
+void main(){vec2 u=gl_FragCoord.xy/res,d=1./res;vec3 c=vec3(0);
+ for(int x=-2;x<=2;x++)for(int y=-2;y<=2;y++){
+  float w=exp(-float(x*x+y*y)*.35);
+  vec3 s=texture(t,u+vec2(x,y)*d*1.3).rgb;float l=dot(s,vec3(.3,.55,.15));c+=s*max(l-th,0.)/max(l,1e-4)*w;}
+ o=vec4(c/8.2,1);}`;
+const FINAL=`#version 300 es
+precision highp float;out vec4 o;uniform sampler2D s,b1,b2,b3;uniform vec2 res;uniform float expo,bloom,warp,fade,flash,time;
+void main(){vec2 u=gl_FragCoord.xy/res;
+ vec2 d=u-.5;float a=atan(d.y,d.x);
+ d*=vec2(1.+warp*.7,1./(1.+warp*1.4));
+ d+=warp*.02*vec2(sin(a*23.+time*19.),cos(a*31.-time*27.));
+ u=.5+d;vec2 ca=d*warp*.09;
+ vec3 base=vec3(texture(s,u+ca).r,texture(s,u).g,texture(s,u-ca).b);
+ vec3 c=base+bloom*(texture(b1,u).rgb*.5+texture(b2,u).rgb*.6+texture(b3,u).rgb*.8);
+ c*=expo;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);
+ c=pow(c,vec3(1./2.2));
+ vec2 q=gl_FragCoord.xy/res-.5;c*=1.-dot(q,q)*(.5+warp*2.);
+ c=mix(c,vec3(1.,.93,.85),flash)*(1.-fade);
+ o=vec4(c,1);}`;
+let progS,progB,progF,fbos=[],W=0,H=0,HDR=false,glOK=false;
+function prog(fs){const p=gl.createProgram();
+ [[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,fs]].forEach(([t,src])=>{const s=gl.createShader(t);gl.shaderSource(s,src);gl.compileShader(s);
+  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(s));gl.attachShader(p,s)});
+ gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p));
+ const u={};return{p,u:n=>n in u?u[n]:(u[n]=gl.getUniformLocation(p,n))}}
+function fbo(w,h){const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);
+ gl.texImage2D(gl.TEXTURE_2D,0,HDR?gl.RGBA16F:gl.RGBA8,w,h,0,gl.RGBA,HDR?gl.HALF_FLOAT:gl.UNSIGNED_BYTE,null);
+ for(const[k,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);
+ const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);return{f,t,w,h}}
+function resize(){const k=Math.min(devicePixelRatio||1,2)*+$('qual').value;
+ const w=Math.max(2,Math.round(cv.clientWidth*k)),h=Math.max(2,Math.round(cv.clientHeight*k));
+ if(w===W&&h===H)return;W=cv.width=w;H=cv.height=h;
+ fbos.forEach(x=>{gl.deleteTexture(x.t);gl.deleteFramebuffer(x.f)});
+ fbos=[fbo(w,h),...[2,4,8].map(d=>fbo(Math.max(1,w/d|0),Math.max(1,h/d|0)))]}
+function pass(pr,target,set){gl.bindFramebuffer(gl.FRAMEBUFFER,target?target.f:null);
+ const w=target?target.w:W,h=target?target.h:H;gl.viewport(0,0,w,h);gl.useProgram(pr.p);gl.uniform2f(pr.u('res'),w,h);set();gl.drawArrays(gl.TRIANGLES,0,3)}
+const tex=(pr,n,i,t)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform1i(pr.u(n),i)};
+function setQ(v){$('qual').value=v;$('q2').value=v;outs()}
+function setAuto(on){AUTO=on;setSw('autoQ',on);$('autoQ2').classList.toggle('on',on)}
+let t0=performance.now(),last=t0,fps=60,frames=0;
+function frame(now){requestAnimationFrame(frame);
+ const dt=Math.min((now-last)/1000,.1);last=now;
+ stepOrbit(dt);lightTick();
+ if(J.on)journey(dt);
+ if(!glOK||!$('bh').classList.contains('on')||!cv.clientWidth)return;
+ const t=(now-t0)/1000;
+ if(S.spin&&!drag&&!J.on)S.yaw+=dt*.05;
+ if(S.tour&&!J.on){$('dist').value=15+9*Math.sin(t*.11);$('incl').value=32*Math.sin(t*.07)+6;outs()}
+ resize();
+ const q=+$('qual').value,U=frameState();
+ gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,null);
+ pass(progS,fbos[0],()=>{const u=progS.u;
+  gl.uniform1f(u('time'),J.on?J.t:t);
+  for(const n of['zoom','temp','outer','beta','fall','jet','debW'])gl.uniform1f(u(n),U[n]);
+  gl.uniform1f(u('diskAmt'),U.disk);
+  for(const n of['cam','fwd','starPos','starVel'])gl.uniform3fv(u(n),U[n]);
+  gl.uniform4fv(u('star'),U.star);gl.uniform4fv(u('deb'),U.deb);
+  gl.uniform1i(u('disk'),U.disk>0?1:0);gl.uniform1i(u('dop'),J.on?1:S.dop);gl.uniform1i(u('lens'),J.on?1:S.lens);gl.uniform1i(u('grid'),J.on?0:S.grid);
+  gl.uniform1i(u('steps'),Math.round(110+q*200+(U.jet||U.deb[3]?70:0)))});
+ for(let i=1;i<4;i++)pass(progB,fbos[i],()=>{tex(progB,'t',0,fbos[i-1].t);gl.uniform1f(progB.u('th'),i===1?(HDR?.9:.7):0)});
+ pass(progF,null,()=>{['s','b1','b2','b3'].forEach((n,i)=>tex(progF,n,i,fbos[i].t));
+  for(const n of['expo','bloom','warp','fade','flash'])gl.uniform1f(progF.u(n),U[n]);gl.uniform1f(progF.u('time'),t)});
+ if(S.shot){S.shot=0;shotOut()}
+ for(let i=0;i<4;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,null)}
+ if(J.on)$('tele').innerHTML=U.tele;
+ fps=fps*.95+(1/Math.max(dt,.001))*.05;frames++;
+ if(AUTO&&frames%45===0){const q0=+$('qual').value;let nq=q0;
+  if(fps<30)nq=Math.max(.3,q0-.08);else if(fps>56)nq=Math.min(1,q0+.04);
+  if(Math.abs(nq-q0)>1e-6)setQ(Math.round(nq*100)/100)}
+ if(frames%20===0){$('hud').textContent=`${fa(fps,0)} فریم · ${fa(W,0)}×${fa(H,0)} · ${HDR?'HDR':'SDR'}`;$('fps').textContent=fa(fps,0)+' فریم';
+  $('camInfo').textContent=`فاصله ${fa($('dist').value,1)} r_s · زاویه ${fa($('incl').value,0)}°`}
+}
+function initGL(){HDR=!!gl.getExtension('EXT_color_buffer_float');
+ progS=prog(SCENE);progB=prog(BLUR);progF=prog(FINAL);fbos=[];W=H=0;glOK=true}
+try{
+ if(!gl)throw new Error('WebGL2 در این مرورگر در دسترس نیست');
+ initGL();
+ if(matchMedia('(pointer:coarse)').matches)setQ(.45);
+}catch(e){$('hud').textContent=e.message;console.error(e)}
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();glOK=false;$('hud').textContent='زمینهٔ گرافیکی از دست رفت؛ در حال بازیابی…'});
+cv.addEventListener('webglcontextrestored',()=>{try{initGL();$('hud').textContent=''}catch(e){$('hud').textContent=e.message}});
+for(const[id,k]of[['tDisk','disk'],['tDop','dop'],['tLens','lens'],['tGrid','grid'],['tSpin','spin'],['tJet','jet'],['tTour','tour']])
+ $(id).onclick=()=>{S[k]^=1;setSw(id,S[k])};
+$('shot').onclick=()=>{S.shot=1};
+const pts=new Map();let drag=false,pinch=0;
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);drag=true;pinch=0;tapDown=pts.size===1?[e.clientX,e.clientY,performance.now()]:null;
+ if(S.tour&&!J.on){S.tour=0;setSw('tTour',0)}};
+let tapDown=null,lastTap=0;
+cv.onpointerup=cv.onpointercancel=e=>{
+ if(e.type==='pointerup'&&tapDown&&pts.size===1){const now=performance.now();
+  if(Math.hypot(e.clientX-tapDown[0],e.clientY-tapDown[1])<8&&now-tapDown[2]<300){
+   if(now-lastTap<350){lastTap=0;resetCamera()}else lastTap=now}}
+ tapDown=null;pts.delete(e.pointerId);drag=pts.size>0;pinch=0};
+function zoom(f){$('dist').value=$('dist').value*f;outs()}
+cv.onpointermove=e=>{const p=pts.get(e.pointerId);if(!p)return;
+ const dx=e.clientX-p[0],dy=e.clientY-p[1];pts.set(e.pointerId,[e.clientX,e.clientY]);
+ if(pts.size===1){S.yaw+=dx*.006;$('incl').value=+$('incl').value+dy*.3;outs()}
+ else{const[a,b]=[...pts.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)zoom(pinch/d);pinch=d}};
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom(1+Math.sign(e.deltaY)*.06)},{passive:false});
+
+/* ───── فیزیک دوبعدی مشترک ───── */
+function fit(c){const k=Math.min(devicePixelRatio||1,2),w=c.clientWidth*k|0,h=c.clientHeight*k|0;
+ if(c.width!==w||c.height!==h){c.width=w;c.height=h}return[c.getContext('2d'),w,h,k]}
+function ring(x,cx,cy,r,col,fill,dash){x.beginPath();x.arc(cx,cy,r,0,7);x.setLineDash(dash||[]);
+ if(fill){x.fillStyle=fill;x.fill()}x.strokeStyle=col;x.stroke();x.setLineDash([])}
+/*PURE-BEGIN*/
+const Opt=(()=>{
+ const BCc=1.5*Math.sqrt(3);
+ function trace(p,v,far){far=far||18;p=p.slice();v=v.slice();
+  const h=p[0]*v[1]-p[1]*v[0],h2=h*h,path=[p.slice()];
+  let ang=0,prev=Math.atan2(v[1],v[0]),minR=Math.hypot(p[0],p[1]),mi=0;
+  const acc=q=>{const r=Math.hypot(q[0],q[1]),k=-1.5*h2/r**5;return[k*q[0],k*q[1]]};
+  for(let i=0;i<6000;i++){const r=Math.hypot(p[0],p[1]),dt=Math.min(.25,.006*r*r+.004);
+   let a=acc(p);v=[v[0]+a[0]*dt/2,v[1]+a[1]*dt/2];p=[p[0]+v[0]*dt,p[1]+v[1]*dt];a=acc(p);v=[v[0]+a[0]*dt/2,v[1]+a[1]*dt/2];
+   path.push(p.slice());const an=Math.atan2(v[1],v[0]);let d=an-prev;d-=Math.round(d/(2*Math.PI))*2*Math.PI;ang+=d;prev=an;
+   const R=Math.hypot(p[0],p[1]);if(R<minR){minR=R;mi=path.length-1}
+   if(R<1)return{path,cap:true,turn:Math.abs(ang),minR,mi};
+   if(R>far&&p[0]*v[0]+p[1]*v[1]>0)break}
+  return{path,cap:false,turn:Math.abs(ang),minR,mi}}
+ function deflection(b){if(!(b>BCc))return null;
+  let lo=1.5,hi=1e6;for(let i=0;i<200;i++){const m=(lo+hi)/2;if(m**3/(m-1)<b*b)lo=m;else hi=m}
+  const u0=1/hi,N=800,f=s=>{if(s<1e-9)return 2/Math.sqrt(2-3*u0);const u=u0*(1-s*s);return 2*u0*s/Math.sqrt(1/(b*b)-u*u+u**3)};
+  let S=f(0)+f(1);for(let i=1;i<N;i++)S+=(i%2?4:2)*f(i/N);
+  return(2*S/N/3-Math.PI)*180/Math.PI}
+ function escapeCone(r){const st=Math.sqrt(1-1/r),psi=Math.asin(Math.min(1,BCc*st/r));
+  return r>1.5?{psi,frac:(1+Math.cos(psi))/2,kind:'in'}:{psi,frac:(1-Math.cos(psi))/2,kind:'out'}}
+ function emit(r,psi){const st=Math.sqrt(1-1/r);return{p:[r,0],v:[Math.cos(psi),Math.sin(psi)/st]}}
+ const lCirc=(r,f)=>f*Math.sqrt(.5*r*r/(r-1.5));
+ const V=(r,L)=>(1-1/r)*(1+L*L/(r*r));
+ function bounds(r0,L){const E2=V(r0,L),dV=V(r0*(1+1e-4),L)-V(r0*(1-1e-4),L);
+  if(Math.abs(dV)<1e-8)return{kind:'circ',E2,rmin:r0,rmax:r0};
+  const inward=dV>0,find=(a,b)=>{let lo=a,hi=b;for(let i=0;i<60;i++){const m=(lo+hi)/2;if((V(m,L)-E2)*(V(lo,L)-E2)>0)lo=m;else hi=m}return(lo+hi)/2};
+  if(inward){let prev=r0;for(let i=1;i<=900;i++){const r=r0-(r0-1)*i/900;if(r<=1)break;if(V(r,L)>=E2)return{kind:'bound',E2,rmin:find(prev,r),rmax:r0};prev=r}return{kind:'plunge',E2,rmin:1,rmax:r0}}
+  let prev=r0;for(let i=1;i<=900;i++){const r=r0*Math.pow(300/r0,i/900);if(V(r,L)>=E2)return{kind:'bound',E2,rmin:r0,rmax:find(prev,r)};prev=r}
+  return{kind:'escape',E2,rmin:r0,rmax:Infinity}}
+ function particle(r0,f){const L=lCirc(r0,f);
+  return{x:r0,y:0,vx:0,vy:L/r0,L,L2:L*L,E:Math.sqrt(V(r0,L)),r0,state:1,tau:0,t:0,phi:0,prevDr:0,runMax:r0,rmin:r0,rmax:r0,peris:[],trail:[],acc:0,
+   n:{x:r0,y:0,vx:0,vy:L/r0,on:1,trail:[],acc:0}}}
+ function advance(p,left){
+  while(left>1e-12&&p.state===1){
+   const r=Math.hypot(p.x,p.y),h=Math.min(left,.01*r);left-=h;
+   let k=-(.5/r**3+1.5*p.L2/r**5);p.vx+=k*p.x*h/2;p.vy+=k*p.y*h/2;p.x+=p.vx*h;p.y+=p.vy*h;
+   const R=Math.hypot(p.x,p.y);
+   if(R<1){p.state=0;break}
+   k=-(.5/R**3+1.5*p.L2/R**5);p.vx+=k*p.x*h/2;p.vy+=k*p.y*h/2;
+   p.tau+=h;p.t+=h*p.E/(1-1/R);p.phi+=p.L/(R*R)*h;
+   if(R<p.rmin)p.rmin=R;if(R>p.rmax)p.rmax=R;if(R>p.runMax)p.runMax=R;
+   const dr=p.x*p.vx+p.y*p.vy;
+   if(p.prevDr<0&&dr>=0&&p.runMax-R>.02*R){p.peris.push({phi:p.phi,tau:p.tau,x:p.x,y:p.y});if(p.peris.length>40)p.peris.shift();p.runMax=R}
+   p.prevDr=dr;
+   p.acc+=h;if(p.acc>=.12){p.acc=0;p.trail.push([p.x,p.y]);if(p.trail.length>3000)p.trail.shift()}
+   if(R>60)p.state=2;
+   const n=p.n;
+   if(n.on){let ln=h;while(ln>1e-9&&n.on){const rn=Math.hypot(n.x,n.y),hh=Math.min(ln,Math.max(.003,.01*rn));ln-=hh;
+     let kn=-.5/rn**3;n.vx+=kn*n.x*hh/2;n.vy+=kn*n.y*hh/2;n.x+=n.vx*hh;n.y+=n.vy*hh;
+     const r2=Math.hypot(n.x,n.y);kn=-.5/r2**3;n.vx+=kn*n.x*hh/2;n.vy+=kn*n.y*hh/2;
+     if(r2>60||r2<.08)n.on=0}
+    n.acc+=h;if(n.acc>=.12){n.acc=0;n.trail.push([n.x,n.y]);if(n.trail.length>3000)n.trail.shift()}}}
+ }
+ return{trace,deflection,escapeCone,emit,lCirc,V,bounds,particle,advance}
+})();
+/*PURE-END*/
+
+/* ───── پرتو نور ───── */
+const ray=b=>Opt.trace([-14,b],[1,0],18);
+const LS={mode:'par',str:0,anim:1,bundle:1,sig:''},LV={s:1,cx:0,cy:0,sx:0};
+const RC=new Map();
+const memo=(k,f)=>{let v=RC.get(k);if(!v){if(RC.size>400)RC.clear();v=f();RC.set(k,v)}return v};
+const emitRay=(r,deg)=>{const e=Opt.emit(r,deg*Math.PI/180);return Opt.trace(e.p,e.v,22)};
+const fan=r=>memo('f'+r.toFixed(3),()=>Array.from({length:37},(_,i)=>({a:i*5,r:emitRay(r,i*5)})));
+const bundleRays=()=>memo('bun',()=>Array.from({length:29},(_,i)=>ray(-7+i*.5)));
+const deflDeg=b=>memo('d'+b.toFixed(4),()=>Opt.deflection(b));
+const D2R=Math.PI/180;
+function cumLen(path){const c=[0];for(let i=1;i<path.length;i++)c.push(c[i-1]+Math.hypot(path[i][0]-path[i-1][0],path[i][1]-path[i-1][1]));return c}
+function photonAt(r){const cum=r.cum||(r.cum=cumLen(r.path)),L=cum[cum.length-1];if(L<=0)return null;
+ const d=((performance.now()/1000)*9)%(L+5);if(d>L)return null;
+ let lo=0,hi=cum.length-1;while(hi-lo>1){const m=(lo+hi)>>1;if(cum[m]<d)lo=m;else hi=m}
+ const f=(d-cum[lo])/Math.max(cum[hi]-cum[lo],1e-9);return[r.path[lo][0]+(r.path[hi][0]-r.path[lo][0])*f,r.path[lo][1]+(r.path[hi][1]-r.path[lo][1])*f]}
+function chart(c,o){const[x,w,h,k]=fit(c);x.clearRect(0,0,w,h);
+ const L=38*k,Rr=8*k,T=8*k,B=20*k,pw=w-L-Rr,ph=h-T-B;
+ const X=v=>L+(v-o.x0)/(o.x1-o.x0)*pw,Y=v=>T+ph-(v-o.y0)/(o.y1-o.y0)*ph;
+ x.font=`${10*k}px Vazirmatn,Tahoma,sans-serif`;x.lineWidth=k;x.setLineDash([]);x.strokeStyle='#26364B';x.fillStyle='#8796AA';
+ x.textAlign='right';x.textBaseline='middle';
+ for(const t of o.yt){const yy=Y(t);x.beginPath();x.moveTo(L,yy);x.lineTo(L+pw,yy);x.stroke();x.fillText(fa(t,o.yd||0),L-4*k,yy)}
+ x.textAlign='center';x.textBaseline='top';
+ for(const t of o.xt){const xx=X(t);x.beginPath();x.moveTo(xx,T);x.lineTo(xx,T+ph);x.stroke();x.fillText(fa(t,0),xx,T+ph+4*k)}
+ x.save();x.beginPath();x.rect(L,T,pw,ph);x.clip();
+ const dash=d=>x.setLineDash((d||[]).map(v=>v*k));
+ for(const v of o.vl||[]){x.beginPath();x.moveTo(X(v.x),T);x.lineTo(X(v.x),T+ph);x.strokeStyle=v.col;x.lineWidth=k;dash(v.dash);x.stroke()}
+ for(const v of o.hl||[]){x.beginPath();x.moveTo(L,Y(v.y));x.lineTo(L+pw,Y(v.y));x.strokeStyle=v.col;x.lineWidth=k;dash(v.dash);x.stroke()}
+ for(const cu of o.curves){x.beginPath();cu.pts.forEach((p,i)=>x[i?'lineTo':'moveTo'](X(p[0]),Y(p[1])));x.strokeStyle=cu.col;x.lineWidth=(cu.w||1.8)*k;dash(cu.dash);x.stroke()}
+ x.restore();x.setLineDash([]);
+ for(const m of o.mk||[]){if(m.x<o.x0||m.x>o.x1)continue;x.beginPath();x.arc(X(m.x),Y(Math.min(m.y,o.y1)),4*k,0,7);x.fillStyle=m.col;x.fill()}
+ x.fillStyle='#8796AA';x.textBaseline='bottom';x.textAlign='right';x.fillText(o.xl||'',L+pw-2*k,T+ph-3*k);
+ x.textAlign='left';x.textBaseline='top';x.fillText(o.yl||'',L+4*k,T+3*k)}
+let DCEX=null;
+function drawDC(){const c=$('dc');if(!c.clientWidth)return;
+ if(LS.mode==='par'){
+  if(!DCEX)DCEX=Array.from({length:240},(_,i)=>{const t=i/239,b=BC+.0005+(12-BC)*t*t;return[b,Opt.deflection(b)]});
+  const b=+$('b').value,dd=b>BC?deflDeg(b):null;
+  $('dctitle').textContent='زاویهٔ انحراف نور (درجه) بر حسب b. آبی: دقیق، خاکستری: تقریب میدان ضعیف ۲/b';
+  chart(c,{x0:2,x1:12,y0:0,y1:360,xt:[3,6,9,12],yt:[0,90,180,270,360],xl:'b',yl:'انحراف °',
+   curves:[{pts:Array.from({length:41},(_,i)=>{const bb=2+i*.25;return[bb,114.5916/bb]}),col:'#8796AA',dash:[4,4],w:1.4},{pts:DCEX,col:'#6eaaff'}],
+   vl:[{x:BC,col:'#e0b04a',dash:[4,4]}],mk:dd==null?[]:[{x:b,y:dd,col:'#fff'}]})
+ }else{
+  const r=+$('rsrc').value;
+  $('dctitle').textContent='سهم جهت‌هایی که از ناظر ساکن می‌گریزند (٪) بر حسب فاصلهٔ منبع';
+  chart(c,{x0:1,x1:12,y0:0,y1:100,xt:[1,3,6,9,12],yt:[0,25,50,75,100],xl:'r (r_s)',yl:'گریز ٪',
+   curves:[{pts:Array.from({length:111},(_,i)=>{const rr=1.003+i*.1;return[rr,100*Opt.escapeCone(rr).frac]}),col:'#55D6C2'}],
+   vl:[{x:1.5,col:'#e0b04a',dash:[4,4]}],hl:[{y:50,col:'#26364B',dash:[3,4]}],mk:[{x:r,y:100*Opt.escapeCone(r).frac,col:'#fff'}]})}}
+function drawLight(){const c=$('lc');if(!c.clientWidth)return;const[x,w,h,k]=fit(c),pt=LS.mode==='pt';
+ const rsrc=+$('rsrc').value,psi=+$('psi').value,b=+$('b').value,cx=w/2,cy=h/2;
+ const s=pt?Math.min(w,h)/(2*Math.max(9,rsrc+5)):Math.min(w/22,h/16);
+ LV.s=s;LV.cx=cx;LV.cy=cy;LV.sx=cx+rsrc*s;
+ x.clearRect(0,0,w,h);x.lineWidth=k;x.setLineDash([]);
+ x.font=`${11*k}px Vazirmatn,Tahoma,sans-serif`;x.textBaseline='bottom';
+ const line=(r,col,lw,flip)=>{x.beginPath();r.path.forEach((p,i)=>x[i?'lineTo':'moveTo'](cx+p[0]*s,cy-(flip?-1:1)*p[1]*s));x.strokeStyle=col;x.lineWidth=lw*k;x.stroke()};
+ let main,rows,note,straight;
+ if(!pt){
+  x.strokeStyle='rgba(224,176,74,.35)';x.setLineDash([2*k,6*k]);
+  for(const sg of[1,-1]){x.beginPath();x.moveTo(0,cy-sg*BC*s);x.lineTo(w,cy-sg*BC*s);x.stroke()}
+  x.setLineDash([]);x.fillStyle='rgba(224,176,74,.8)';x.textAlign='left';x.fillText('b = ±'+fa(BC,3),8*k,cy-BC*s-3*k);
+  ring(x,cx,cy,1.5*s,'#e0b04a',null,[6*k,6*k]);ring(x,cx,cy,s,'#ffb45c','#000');
+  if(LS.bundle)for(const r of bundleRays())line(r,r.cap?'rgba(255,90,90,.45)':'rgba(110,170,255,.4)',1);
+  main=ray(b);straight=[[-14,b],[18,b]];
+  line(main,'#fff',2.5);
+  const dd=b>BC?deflDeg(b):null,weak=b>0?114.5916/b:null;
+  rows=[['پارامتر برخورد b',fa(b,3)+' r_s'],['b ÷ b بحرانی',fa(b/BC,3)],['وضعیت',main.cap?'سقوط در سیاه‌چاله':'گریز'],
+   ['نزدیک‌ترین فاصله',main.cap?'—':fa(main.minR,2)+' r_s'],['انحراف کل (دقیق)',dd==null?'—':fa(dd,2)+'°'],['تقریب میدان ضعیف ۲/b',weak==null?'—':fa(weak,2)+'°'],
+   ['دقیق ÷ ضعیف',dd==null?'—':'×'+fa(dd/weak,2)]];
+  note=main.cap?'این پرتو در سیاه‌چاله سقوط می‌کند. ':`این پرتو می‌گریزد و در مجموع ${fa(dd,1)} درجه خم می‌شود. `;
+  note+=`مقدار بحرانی b برابر ${fa(BC,3)} است. دایرهٔ خط‌چین «کرهٔ فوتونی» است، جایی که نور می‌تواند دور سیاه‌چاله بچرخد. خط‌چین‌های طلایی مرز سایه‌اند: هر پرتوی که از میان آن‌ها بگذرد بلعیده می‌شود.`;
+ }else{
+  ring(x,cx,cy,1.5*s,'#e0b04a',null,[6*k,6*k]);ring(x,cx,cy,s,'#ffb45c','#000');
+  if(LS.bundle)for(const f of fan(rsrc))for(const fl of[0,1]){if(fl&&(f.a===0||f.a===180))continue;line(f.r,f.r.cap?'rgba(255,90,90,.42)':'rgba(110,170,255,.38)',1,fl)}
+  main=emitRay(rsrc,psi);const th=psi*D2R,st=Math.sqrt(1-1/rsrc);
+  straight=[[rsrc,0],[rsrc+40*Math.cos(th),40*Math.sin(th)]];
+  line(main,'#fff',2.5);
+  x.beginPath();x.arc(LV.sx,cy,5*k,0,7);x.fillStyle='#ffd37a';x.fill();
+  const cone=Opt.escapeCone(rsrc),bl=rsrc*Math.sin(th)/st;
+  rows=[['فاصلهٔ منبع',fa(rsrc,2)+' r_s'],['زاویهٔ گسیل ψ',fa(psi,1)+'°'],['b محلی ÷ b بحرانی',fa(bl/BC,3)],['وضعیت پرتو',main.cap?'سقوط در سیاه‌چاله':'گریز'],
+   [cone.kind==='in'?'مخروط سقوط (از جهت درون‌سو)':'مخروط گریز (از جهت برون‌سو)',fa(cone.psi/D2R,1)+'°'],['سهم جهت‌های گریز',fa(100*cone.frac,1)+'٪'],
+   ['ضریب انتقال گرانشی نور',fa(st,3)]];
+  note=(rsrc>1.5?`منبع بیرون کرهٔ فوتونی است: همهٔ پرتوهای برون‌سو می‌گریزند و فقط پرتوهای درون‌سو در مخروطی به نیم‌زاویهٔ ${fa(cone.psi/D2R,1)}° می‌افتند.`:rsrc<1.5?`منبع درون کرهٔ فوتونی است: فقط پرتوهای برون‌سو در مخروطی به نیم‌زاویهٔ ${fa(cone.psi/D2R,1)}° می‌گریزند.`:'منبع دقیقاً روی کرهٔ فوتونی است: نیمی از جهت‌ها می‌گریزند.')
+   +` نوری که می‌گریزد با ضریب ${fa(st,3)} سرخ‌تر می‌شود. این محاسبه برای منبع ساکن است.`;
+ }
+ if(LS.str){x.beginPath();straight.forEach((p,i)=>x[i?'lineTo':'moveTo'](cx+p[0]*s,cy-p[1]*s));x.strokeStyle='rgba(180,190,205,.6)';x.setLineDash([4*k,5*k]);x.lineWidth=k;x.stroke();x.setLineDash([])}
+ if(!main.cap&&!pt){const q=main.path[main.mi];x.beginPath();x.arc(cx+q[0]*s,cy-q[1]*s,3.5*k,0,7);x.strokeStyle='#55D6C2';x.lineWidth=1.5*k;x.stroke()}
+ if(LS.anim){const q=photonAt(main);if(q){x.save();x.shadowColor='#fff';x.shadowBlur=14*k;x.beginPath();x.arc(cx+q[0]*s,cy-q[1]*s,4.5*k,0,7);x.fillStyle='#fff';x.fill();x.restore()}}
+ const sig=rows.map(r=>r[1]).join('|')+LS.mode;
+ if(sig!==LS.sig){LS.sig=sig;$('ltbl').innerHTML=rows.map(a=>`<tr><td>${a[0]}</td><td>${a[1]}</td></tr>`).join('');$('lnote').textContent=note;drawDC()}}
+const lightTick=()=>{if(LS.anim&&$('light').classList.contains('on'))drawLight()};
+let lDrag=false;
+function lSet(e){const c=$('lc'),r=c.getBoundingClientRect(),px=(e.clientX-r.left)*c.width/r.width,py=(e.clientY-r.top)*c.height/r.height;
+ if(LS.mode==='par'){$('b').value=clamp(Math.abs(LV.cy-py)/LV.s,0,7)}
+ else{const a=Math.abs(Math.atan2(LV.cy-py,px-LV.sx))/D2R;$('psi').value=clamp(a,0,180)}
+ outs();drawLight()}
+$('lc').onpointerdown=e=>{$('lc').setPointerCapture(e.pointerId);lDrag=true;lSet(e)};
+$('lc').onpointermove=e=>{if(lDrag)lSet(e)};
+$('lc').onpointerup=$('lc').onpointercancel=()=>{lDrag=false};
+for(const id of['b','rsrc','psi'])$(id).addEventListener('input',()=>{drawLight();if(id!=='b'||LS.mode==='par')drawDC()});
+document.querySelectorAll('#lmode button').forEach(b=>b.onclick=()=>{LS.mode=b.dataset.m;
+ document.querySelectorAll('#lmode button').forEach(o=>o.classList.toggle('on',o===b));
+ $('parCtl').hidden=LS.mode!=='par';$('ptCtl').hidden=LS.mode!=='pt';LS.sig='';drawLight()});
+$('bundle').onclick=()=>{LS.bundle^=1;setSw('bundle',LS.bundle);drawLight()};
+$('tStr').onclick=()=>{LS.str^=1;setSw('tStr',LS.str);drawLight()};
+$('tAnim').onclick=()=>{LS.anim^=1;setSw('tAnim',LS.anim);drawLight()};
+$('crit').onclick=()=>{$('b').value=2.599;outs();drawLight()};
+$('weakb').onclick=()=>{$('b').value=6;outs();drawLight()};
+$('srcPh').onclick=()=>{$('rsrc').value=1.5;$('psi').value=90;outs();drawLight()};
+$('srcNear').onclick=()=>{$('rsrc').value=1.1;$('psi').value=40;outs();drawLight()};
+addEventListener('resize',()=>{drawLight();drawEff()});
+
+/* ───── مدار ذرات ───── */
+let parts=[],hue=30,oFrame=0,viewR=12;
+const OS={newt:0,mark:1},OM={st:10,sg:4.297e6},OV={s:1};let omk='sg';
+const rscOf=()=>Phys.rs(OM[omk])/Phys.c;
+function tfmt(sec){if(!isFinite(sec))return'∞';const a=Math.abs(sec);
+ if(a<1e-3)return fa(sec*1e6,1)+' µs';if(a<1)return fa(sec*1e3,1)+' ms';if(a<120)return fa(sec,1)+' s';if(a<7200)return fa(sec/60,1)+' min';return fa(sec/3600,2)+' h'}
+function launch(){const p=Opt.particle(+$('r0').value,+$('vf').value);p.c=`hsl(${hue=(hue+67)%360},90%,65%)`;parts.push(p);if(parts.length>5)parts.shift()}
+function updPreview(){const r=+$('r0').value,L=Opt.lCirc(r,+$('vf').value),B=Opt.bounds(r,L);let t;
+ if(B.kind==='circ')t=r>3?`مدار دایره‌ای پایدار در ${fa(r,1)} r_s. بیرون از آخرین مدار پایدار است، پس اختلال کوچک بزرگ نمی‌شود.`:`مدار دایره‌ای ناپایدار: ${fa(r,1)} r_s درون آخرین مدار پایدار است. خطای عددی کوچک هم ذره را از آن بیرون می‌اندازد.`;
+ else if(B.kind==='bound'){const p=2*B.rmin*B.rmax/(B.rmin+B.rmax);t=`مدار مقید: حضیض ${fa(B.rmin,2)} و اوج ${fa(B.rmax,2)} r_s. تقریب میدان ضعیف برای تقدّم حضیض: ${fa(3*Math.PI/p/D2R,1)}° در هر مدار (برای مدارهای فشرده کمتر از مقدار واقعی است).`}
+ else if(B.kind==='plunge')t='سقوط: سد پتانسیل ذره را برنمی‌گرداند و به افق می‌رسد.';
+ else t='مدار باز: انرژی ذره برای فرار کافی است.';
+ $('opreview').textContent=`${t} E=${fa(Math.sqrt(B.E2),4)} · L=${fa(L,3)}`}
+function drawEff(){const c=$('ec');if(!c.clientWidth)return;
+ const r0=+$('r0').value,L=Opt.lCirc(r0,+$('vf').value),B=Opt.bounds(r0,L),xmax=Math.max(14,r0*1.4),ymax=Math.max(1.15,B.E2*1.1);
+ const pts=Array.from({length:200},(_,i)=>{const r=1+(xmax-1)*i/199;return[r,Opt.V(r,L)]});
+ const mk=[{x:r0,y:B.E2,col:'#fff'}];if(B.kind==='bound')mk.push({x:B.rmin===r0?B.rmax:B.rmin,y:B.E2,col:'#55D6C2'});
+ chart(c,{x0:1,x1:xmax,y0:0,y1:ymax,xt:xmax>20?[1,5,10,15,20,25]:[1,4,8,12,16],yt:[0,.5,1],yd:1,xl:'r (r_s)',yl:'V مؤثر',
+  curves:[{pts,col:'#6eaaff'}],hl:[{y:B.E2,col:'#55D6C2',dash:[5,4]},{y:1,col:'#8796AA',dash:[2,4]}],vl:[{x:3,col:'#57c98a',dash:[4,4]},{x:1.5,col:'#e0b04a',dash:[4,4]}],mk})}
+function updOTable(){const p=parts[parts.length-1],el=$('otbl');if(!p){el.innerHTML='';return}
+ const R=Math.hypot(p.x,p.y),rc=rscOf(),pe=p.peris;let prec='—',per='—',weak='—';
+ if(pe.length>=2){const a=pe[pe.length-1],b=pe[pe.length-2];prec=fa((a.phi-b.phi-2*Math.PI)/D2R,1)+'° در هر مدار';per=tfmt((a.tau-b.tau)*rc)}
+ if(p.rmax-p.rmin>.05&&p.state===1){const q=2*p.rmin*p.rmax/(p.rmin+p.rmax);weak=fa(3*Math.PI/q/D2R,1)+'°'}
+ const rows=[['وضعیت',p.state===1?'در حال حرکت':p.state===0?'بلعیده شد':'گریخت'],['فاصله از مرکز',p.state===0?'< ۱ r_s':fa(R,2)+' r_s'],
+  ['انرژی ویژه E (÷ mc²)',fa(p.E,4)],['تکانهٔ ویژه L (r_s·c)',fa(p.L,3)],
+  ['dt÷dτ (زمان دورناظر ÷ زمان ذره)',p.state===1?'×'+fa(p.E/(1-1/R),3):'∞'],
+  ['زمان ذره (ویژه)',tfmt(p.tau*rc)],['زمان ناظر دور',tfmt(p.t*rc)],['دورهٔ شعاعی (زمان ذره)',per],['تقدّم حضیض (اندازه‌گیری)',prec],['تقریب میدان ضعیف ۳π/p',weak]];
+ el.innerHTML=rows.map(a=>`<tr><td>${a[0]}</td><td>${a[1]}</td></tr>`).join('')}
+function stepOrbit(dt){const c=$('oc');if(!c.clientWidth)return;
+ const tot=dt*22*+$('osp').value;for(const p of parts)Opt.advance(p,tot);
+ oFrame++;
+ const[x,w,h,k]=fit(c);
+ const tgt=Math.max(9,+$('r0').value*1.15,...parts.map(p=>p.r0*1.15));viewR+=(tgt-viewR)*.15;
+ const s=Math.min(w,h)/(2*viewR),cx=w/2,cy=h/2;OV.s=s;OV.cx=cx;OV.cy=cy;
+ x.clearRect(0,0,w,h);x.lineWidth=k;
+ ring(x,cx,cy,3*s,'#57c98a',null,[5*k,5*k]);ring(x,cx,cy,1.5*s,'#e0b04a',null,[3*k,5*k]);ring(x,cx,cy,s,'#ffb45c','#000');
+ x.font=`${11*k}px Vazirmatn,Tahoma,sans-serif`;x.textAlign='left';x.textBaseline='bottom';x.fillStyle='rgba(87,201,138,.85)';
+ x.fillText('آخرین مدار پایدار',cx+3*s*.72+4*k,cy-3*s*.72);
+ if(s*1.5>26){x.fillStyle='rgba(224,176,74,.85)';x.fillText('کرهٔ فوتونی',cx+1.5*s*.72+4*k,cy-1.5*s*.72)}
+ const draw=(tr,col,lw,dash,alpha)=>{const n=tr.length;if(n<2)return;const parts3=3;x.setLineDash((dash||[]).map(v=>v*k));
+  for(let q=0;q<parts3;q++){const a=Math.floor(n*q/parts3),b=Math.min(n,Math.floor(n*(q+1)/parts3)+1);x.globalAlpha=alpha*(.3+.7*(q+1)/parts3);
+   x.beginPath();for(let i=a;i<b;i++)x[i>a?'lineTo':'moveTo'](cx+tr[i][0]*s,cy-tr[i][1]*s);x.strokeStyle=col;x.lineWidth=lw*k;x.stroke()}
+  x.globalAlpha=1;x.setLineDash([])};
+ for(const p of parts){
+  if(OS.newt)draw(p.n.trail,p.c,1.2,[4,5],.55);
+  draw(p.trail,p.c,1.7,null,1);
+  if(p.state===1)x.beginPath(),x.arc(cx+p.x*s,cy-p.y*s,4*k,0,7),x.fillStyle=p.c,x.fill();
+  if(OS.newt&&p.state===1&&p.n.on){x.beginPath();x.arc(cx+p.n.x*s,cy-p.n.y*s,3*k,0,7);x.strokeStyle=p.c;x.stroke()}
+  if(OS.mark)for(const q of p.peris){x.beginPath();x.arc(cx+q.x*s,cy-q.y*s,3*k,0,7);x.strokeStyle=p.c;x.stroke()}}
+ x.strokeStyle='#8796AA';x.fillStyle='#8796AA';x.textAlign='left';x.textBaseline='bottom';
+ const bx=14*k,by=h-14*k;x.beginPath();x.moveTo(bx,by);x.lineTo(bx+5*s,by);x.moveTo(bx,by-4*k);x.lineTo(bx,by+4*k);x.moveTo(bx+5*s,by-4*k);x.lineTo(bx+5*s,by+4*k);x.stroke();x.fillText(fa(5,0)+' r_s',bx,by-6*k);
+ if(oFrame%8===0)updOTable();
+ if(oFrame%30===0)drawEff()}
+$('launch').onclick=()=>{launch();updOTable()};
+$('clear').onclick=()=>{parts=[];updOTable()};
+$('oc').onclick=e=>{const c=$('oc'),r=c.getBoundingClientRect(),px=(e.clientX-r.left)*c.width/r.width,py=(e.clientY-r.top)*c.height/r.height;
+ $('r0').value=clamp(Math.hypot(px-OV.cx,py-OV.cy)/OV.s,1.6,20);outs();launch();updPreview();drawEff();updOTable()};
+for(const id of['r0','vf'])$(id).addEventListener('input',()=>{updPreview();drawEff()});
+document.querySelectorAll('#opre button').forEach(b=>b.onclick=()=>{const[r,f]=b.dataset.o.split(',');$('r0').value=r;$('vf').value=f;outs();parts=[];launch();updPreview();drawEff();updOTable();
+ document.querySelectorAll('#opre button').forEach(o=>o.classList.toggle('on',o===b))});
+$('panelOrbit').addEventListener('input',e=>{if(e.target.id==='r0'||e.target.id==='vf')document.querySelectorAll('#opre button.on').forEach(b=>b.classList.remove('on'))});
+$('tNewt').onclick=()=>{OS.newt^=1;setSw('tNewt',OS.newt)};
+$('tMark').onclick=()=>{OS.mark^=1;setSw('tMark',OS.mark)};
+document.querySelectorAll('#omass button').forEach(b=>b.onclick=()=>{omk=b.dataset.k;document.querySelectorAll('#omass button').forEach(o=>o.classList.toggle('on',o===b));updOTable()});
+launch();updPreview();
+
+/* ───── محاسبه‌گر ───── */
+function human(v,u){if(!isFinite(v))return'∞';const a=Math.abs(v);
+ if(a!==0&&(a>=1e7||a<1e-3)){const e=Math.floor(Math.log10(a));return`${fa(v/10**e,2)}×۱۰^${fa(e,0)} ${u}`}
+ return`${fa(v,3)} ${u}`}
+function calc(){const M=10**+$('mass').value,r=+$('robs').value,rs=Phys.rs(M),c=Phys.c;
+ $('massOut').textContent=human(M,'');$('robs').nextElementSibling.textContent=fa(r,3);
+ const tau=Math.sqrt(1-1/r);
+ const rows=[['شعاع افق رویداد',human(rs/1000,'km')],['کرهٔ فوتونی',human(1.5*rs/1000,'km')],['آخرین مدار پایدار',human(Phys.isco(M)/1000,'km')],
+  ['قطر سایه (ناظر دور)',human(2*BC*rs/1000,'km')],['دورهٔ گردش در آخرین مدار پایدار (زمان دورناظر)',human(Phys.iscoPeriod(M),'s')],
+  ['گذر یک ساعتِ دوردست برای ناظر ساکن در فاصلهٔ انتخابی',human(60*tau,'min')],['انتقال به سرخ گرانشی z',human(1/tau-1,'')],
+  ['اختلاف کشند سر تا پا در افق (قد ۱٫۸ متر)',human(Phys.tidalG(M),'g')],['زمان ویژهٔ افق تا تکینگی (سقوط از بی‌نهایت)',human(Phys.tauHorizon(M),'s')],['دمای هاوکینگ',human(Phys.hawking(M),'K')]];
+ $('tbl').innerHTML=rows.map(a=>`<tr><td>${a[0]}</td><td>${a[1]}</td></tr>`).join('')}
+for(const[n,m]of[['۱ خورشید',1],['دجاجه X-1',21],['کمان A*',4.297e6],['3C 273',3e8],['M87*',6.5e9]]){const b=document.createElement('button');b.textContent=n;
+ b.onclick=()=>{$('mass').value=Math.log10(m);calc()};$('presets').append(b)}
+$('mass').oninput=$('robs').oninput=calc;calc();
+
+/* ───── سفر ───── */
+const J={on:false,paused:false,t:0,cap:-1,hit:false};
+/* یکای زمان: rs/c برای کمان A* (۴٫۲۹۷ میلیون خورشید) = ۴۲٫۳ ثانیه؛ یکای طول: ۱۲٫۷ میلیون کیلومتر */
+const RSKM=12.69e6,RSC=42.33,RSTAR=.439,RP=26;
+const ACT=[0,46,74,156,180,220];
+const END=259.9;
+const CAPS=[
+[0,'۲٫۴ میلیارد سال نوری دورتر: کوازار 3C 273.'],[8,'سیاه‌چاله‌ای چند صد میلیون برابر خورشید که حریصانه گاز می‌بلعد.'],
+[17,'قرصِ دور آن چند تریلیون برابر خورشید می‌تابد.'],[26,'دو فوران با سرعتی نزدیک به نور بیرون می‌زنند.'],
+[35,'فورانی که به سمت شما می‌آید بسیار پرنورتر دیده می‌شود: پرتوافکنی نسبیتی.'],
+[46,'حالا خانه: مرکز راه شیری، ۲۷ هزار سال نوری تا زمین.'],[54,'کمان A*، ۴٫۳ میلیون برابر خورشید. امروز تقریباً گرسنه و تاریک است.'],
+[64,'مدار ستاره‌های نزدیک آن جایش را لو داد، و تصویر سایه‌اش را هم دیده‌ایم.'],
+[74,'یک ستارهٔ آبی ۲۰ برابر خورشید نزدیک می‌شود. (سناریوی فرضی)'],[86,'شعاعش حدود ۵٫۶ میلیون کیلومتر و دمایش بیش از ۳۰ هزار کلوین است.'],
+[98,'در ۳۳۰ میلیون کیلومتری، کشند از گرانش خود ستاره قوی‌تر می‌شود.'],[108,'ستاره دیگر نمی‌تواند خودش را نگه دارد.'],
+[120,'بقایا روی مدارهای کمی متفاوت می‌افتند و رشته می‌شوند.'],[138,'حدود نیمی می‌گریزد و نیم دیگر برمی‌گردد.'],
+[156,'ماه‌ها بعد…'],[161,'بقایای برگشته قرصی داغ ساخته‌اند. رنگ واقعی‌اش آبی‌سفید است.'],[171,'یک سمت روشن‌تر است، چون گازش به طرف شما می‌آید.'],
+[180,'موتورها خاموش. سقوط آزاد.'],[190,'آن حلقه‌ها نورِ پشت سیاه‌چاله است.'],[204,'کرهٔ فوتونی: نور هم اینجا می‌تواند دور بزند.'],
+[220,'از این لحظه، ساعت‌ها واقعی است.'],[228,'به پشت سر نگاه کنید: جهان بیرون سرخ‌تر و کم‌نورتر می‌شود.'],
+[232,'از افق گذشتید. هیچ دیواری نبود و چیزی حس نکردید.'],[240,'۲۰ ثانیه تا تکینگی. هر مسیری به آن ختم می‌شود.'],
+[249,'آسمان دارد در نواری دور شما فشرده می‌شود.'],[256.5,'کشش کشندی فقط در آخرین کسرهای ثانیه تعیین‌کننده می‌شود.']];
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+const ease=(a,b,t)=>{const x=clamp((t-a)/(b-a),0,1);return x*x*(3-2*x)};
+const mix=(a,b,x)=>a+(b-a)*x;
+const sph=(r,az,el)=>[r*Math.cos(el)*Math.cos(az),r*Math.sin(el),r*Math.cos(el)*Math.sin(az)];
+const sub=(a,b)=>a.map((x,i)=>x-b[i]),add=(a,b)=>a.map((x,i)=>x+b[i]),mul=(a,k)=>a.map(x=>x*k);
+const unit=a=>mul(a,1/(Math.hypot(...a)||1));
+const tauOf=r=>2/3*RSC*r**1.5, rOf=tau=>(1.5*tau/RSC)**(2/3);
+const act=t=>ACT.filter(a=>t>=a).length-1;
+function barker(t){const W=t/Math.sqrt(2*RP**3/.5),A=1.5*W,B=Math.cbrt(A+Math.sqrt(A*A+1));return B-1/B} /* D=tan(f/2) */
+function frameState(){
+ const U={cam:[40,5,0],fwd:[-1,0,0],zoom:1.25,temp:30000,outer:18,beta:0,fall:0,disk:0,jet:0,starPos:[0,0,0],starVel:[0,0,0],
+  star:[RSTAR,0,0,33000],deb:[RP,0,.01,0],debW:.3,expo:1,bloom:.8,warp:0,fade:0,flash:0,tele:'',lapse:0};
+ if(!J.on){U.cam=sph(+$('dist').value,S.yaw,$('incl').value*Math.PI/180);U.fwd=unit(mul(U.cam,-1));
+  U.temp=+$('temp').value;U.outer=+$('outer').value;U.disk=S.disk;U.jet=S.jet;U.expo=+$('expo').value;U.bloom=+$('bloom').value;return U}
+ const t=J.t,a=act(t),k=t-ACT[a];
+ if(a===0){U.disk=1;U.jet=1;U.temp=28000;
+  const r=mix(170,55,ease(8,44,t));U.cam=sph(r,.6+t*.02,mix(.75,.55,ease(0,44,t)));U.fwd=unit(mul(U.cam,-1));
+  U.zoom=mix(1.35,1.2,ease(20,44,t));U.expo=.5;U.bloom=.8;
+  U.tele=`3C 273<br>جرم: حدود ۳۰۰ تا ۴۰۰ میلیون خورشید<br>شعاع افق: حدود ۶ تا ۸ واحد نجومی<br>طول فوران واقعی: حدود ۲۰۰ هزار سال نوری`}
+ else if(a===1){const r=mix(48,16,ease(0,28,k));U.cam=sph(r,2+t*.035,.1);U.fwd=unit(mul(U.cam,-1));U.expo=1.3;
+  U.tele=`کمان A*<br>شعاع افق: ۱۲٫۷ میلیون کیلومتر<br>فاصلهٔ شما: ${fa(r*12.69,0)} میلیون کیلومتر`}
+ else if(a===2){
+  const sim=k<34?mix(-560,0,ease(0,34,k)*.3+k/34*.7):(k-34)/48*950;
+  const D=barker(sim),f=2*Math.atan(D),r=RP*(1+D*D),P=[r*Math.cos(f),0,r*Math.sin(f)];
+  const sp=Math.sqrt(.25/RP); /* sqrt(GM/p) با p=2·RP: سرعت حضیض = 2·sp ≈ ۰٫۲ c */
+  U.starPos=P;U.starVel=[-Math.sin(f)*sp,0,(Math.cos(f)+1)*sp];
+  const stretch=.12*(RP/r)**3+2.2*ease(-40,200,sim);
+  const amount=1-ease(30,190,sim);U.star=[RSTAR*(1-.45*ease(0,190,sim)),stretch,amount,33000];
+  const half=RSTAR*1.5+Math.sqrt(2*.5*RSTAR/RP**2)*Math.max(sim,0),dsdf=RP/Math.cos(f/2)**3;
+  U.deb=[RP,f,half/dsdf,ease(-30,120,sim)*1.1];U.debW=RSTAR*(.75+.5*ease(0,900,sim));
+  const out=ease(36,66,k),er=unit(P),et=[-er[2],0,er[0]];
+  const close=add(P,add(add(mul(er,mix(5.5,2.7,ease(0,20,k))),mul(et,1.1)),[0,.55,0]));
+  const wide=add(P,add(add(mul(er,22),mul(et,6)),[0,34,0]));
+  U.cam=close.map((x,i)=>mix(x,wide[i],out));
+  const tgt=add(P,mul(er,-.4)).map((x,i)=>mix(x,add(P,mul(er,-9))[i],out));
+  U.fwd=unit(sub(tgt,U.cam));U.zoom=1.25;U.expo=.85;U.bloom=.7;
+  U.lapse=k<34?560*.7/34*RSC:950/48*RSC;
+  U.tele=`فاصله تا سیاه‌چاله: ${fa(r*12.69,0)} میلیون کیلومتر<br>سرعت ستاره: ${fa(100*Phys.parabolicSpeed(r),0)}٪ سرعت نور<br>${sim<0?'تا حضیض: ':'پس از حضیض: '}${fa(Math.abs(sim)*RSC/3600,1)} ساعت`}
+ else if(a===3){U.disk=ease(3,9,k);U.outer=26;U.temp=45000;U.cam=sph(mix(52,30,ease(0,24,k)),4+k*.05,mix(.32,.13,ease(0,24,k)));
+  U.fwd=unit(mul(U.cam,-1));U.expo=.45;U.bloom=.6;U.tele=`دمای بیشینهٔ قرص: حدود ده‌ها تا صدها هزار کلوین<br>لبهٔ درونی: ۳ برابر شعاع افق`}
+ else{let tau;
+  if(a===4){const x=k/(ACT[5]-ACT[4]);tau=Math.exp(mix(Math.log(tauOf(14)),Math.log(40),x));U.lapse=tau*Math.log(tauOf(14)/40)/(ACT[5]-ACT[4])}
+  else{tau=Math.max(40-k,0);U.lapse=1}
+  const r=Math.max(rOf(tau),.02);
+  U.disk=1;U.outer=26;U.temp=45000;U.fall=ease(ACT[4]+2,ACT[4]+8,t);U.beta=Math.sqrt(1/r);
+  U.cam=sph(r,4+24*.05+(t-ACT[4])*.04,mix(.13,.07,ease(180,215,t)));
+  const look=1.0*ease(196,208,t)+2.1*ease(224,230,t)-1.45*ease(243,251,t);
+  const c=unit(mul(U.cam,-1)),s=unit([-c[2],0,c[0]]);U.fwd=unit(add(mul(c,Math.cos(look)),mul(s,Math.sin(look))));
+  U.zoom=mix(1.25,.65,ease(188,214,t));U.expo=.55-.2*ease(188,214,t);U.bloom=.8-.4*ease(188,214,t);U.expo*=1+2.2*ease(226,238,t);
+  /* کشش کشندی واقعی (قد ۱٫۸ متر) و پیوند شدت اعوجاج تصویر به آن: از ۰٫۳ g تا ۳۰ g */
+  const dv=Phys.tidalG(4.297e6)/Math.max(rOf(tau),.001)**3;
+  U.warp=clamp(Math.log10(Math.max(dv,1e-6)/.3)/1.7,0,1)*(RM?.35:1);
+  U.flash=RM?0:Math.max(0,1-Math.abs(t-(END-.2))/.2);U.fade=ease(END-.15,END,t);
+  U.tele=`${r>1?'فاصله از مرکز: '+fa(r*12.69,1)+' میلیون کیلومتر':'درون افق رویداد'}<br>سرعت نسبت به ناظر ساکن: ${r>1?fa(100*Math.sqrt(1/r),0)+'٪ نور':'ناظر ساکنی وجود ندارد'}<br>کشش سر تا پا: ${fa(dv,dv<.01?5:2)} g<br>تا مرکز، به ساعت شما: ${fa(Math.floor(tau/60),0)}:${fa(Math.floor(tau%60),0).padStart(2,'۰')}`}
+ for(const b of ACT.slice(1,5))U.fade=Math.max(U.fade,1-Math.min(1,Math.abs(t-b)/1.1));
+ if(U.lapse>1.5)U.tele+=`<br>گذر زمان: ×${fa(U.lapse,0)}`;
+ return U}
+let seekDrag=false;
+function journey(dt){
+ if(!J.paused&&J.t<END+1)J.t+=dt;const t=J.t;
+ let i=0;while(i<CAPS.length-1&&t>=CAPS[i+1][0])i++;
+ if(i!==J.cap){J.cap=i;const c=$('cap');c.classList.remove('show');void c.offsetWidth;c.textContent=CAPS[i][1];c.classList.add('show')}
+ if(t>END-.7&&!J.hit){J.hit=true;if(!RM&&navigator.vibrate)navigator.vibrate([300,50,500])}
+ if(!seekDrag)$('seekr').value=Math.min(t,END);
+ $('credit').style.opacity=ease(.3,1.6,t)*(1-ease(4.6,6.2,t));
+ sound(t);
+ if(t>END+.6)$('end').classList.add('on');
+}
+let A;
+function audioInit(){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+ if(A){A.x.resume();return}
+ const x=new C(),out=x.createDynamicsCompressor(),m=x.createGain();m.gain.value=0;m.connect(out);out.connect(x.destination);
+ const lp=x.createBiquadFilter();lp.type='lowpass';lp.frequency.value=300;lp.connect(m);
+ const os=[55,55.4,82.5,110.7].map((f,i)=>{const o=x.createOscillator(),g=x.createGain();o.type=i<2?'sawtooth':'sine';o.frequency.value=f;g.gain.value=i<2?.22:.3;o.connect(g);g.connect(lp);o.start();return{o,f}});
+ const buf=x.createBuffer(1,x.sampleRate*3,x.sampleRate),d=buf.getChannelData(0);let y=0;
+ for(let i=0;i<d.length;i++){y=(y+.02*(Math.random()*2-1))/1.02;d[i]=y*3.5}
+ const n=x.createBufferSource(),ng=x.createGain();n.buffer=buf;n.loop=true;ng.gain.value=0;n.connect(ng);ng.connect(m);n.start();
+ A={x,m,lp,os,ng,beat:0};x.resume()}
+function thump(v){const{x,m}=A,o=x.createOscillator(),g=x.createGain(),n=x.currentTime;
+ o.frequency.setValueAtTime(90,n);o.frequency.exponentialRampToValueAtTime(32,n+.25);g.gain.setValueAtTime(v,n);g.gain.exponentialRampToValueAtTime(.001,n+.4);
+ o.connect(g);g.connect(m);o.start(n);o.stop(n+.45)}
+function sound(t){if(!A)return;const n=A.x.currentTime,near=ease(182,255,t),off=(J.paused||MUTE)?0:1-ease(END-.3,END,t);
+ const q=1-ease(44,47,t),tde=ease(100,115,t)*(1-ease(150,156,t));
+ A.m.gain.setTargetAtTime((.55-.3*ease(46,50,t)*(1-ease(72,100,t)))*ease(0,4,t)*off,n,.08);
+ A.lp.frequency.setTargetAtTime(220+600*q+900*tde+2400*near*near,n,.3);
+ for(const{o,f}of A.os)o.frequency.setTargetAtTime(f*(1+.33*q)*(1-.45*near)*(1+2.5*ease(END-4,END,t)),n,.2);
+ A.ng.gain.setTargetAtTime(.8*q+.9*tde+1.3*near,n,.3);
+ if(!J.paused&&!MUTE&&t>182&&t<END-.5&&t>A.beat){thump(.9);A.beat=t+mix(1.2,.34,near)}}
+function stopSound(){A&&A.m.gain.setTargetAtTime(0,A.x.currentTime,.1)}
+function seek(t){J.t=clamp(t,0,END);J.cap=-1;J.hit=false;if(A)A.beat=J.t;$('end').classList.remove('on')}
+function startJourney(){J.on=true;J.paused=false;$('pause').textContent='❚❚';seek(0);
+ audioInit();$('intro').classList.remove('on');document.body.classList.add('cinema');
+ showSec('bh');
+ document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}
+function leave(toLab){J.on=false;stopSound();document.body.classList.remove('cinema');for(const i of['intro','end','sci'])$(i).classList.remove('on');
+ document.fullscreenElement&&document.exitFullscreen().catch(()=>{});
+ if(toLab===true){showSec('bh');$('dist').value=8;$('incl').value=6;$('temp').value=30000;S.disk=1;setSw('tDisk',1);outs()}}
+$('go').onclick=$('again').onclick=$('replay').onclick=startJourney;
+$('lab').onclick=$('quit').onclick=()=>leave();
+$('lab2').onclick=()=>leave(true);
+$('pause').onclick=()=>{J.paused=!J.paused;$('pause').textContent=J.paused?'▶':'❚❚'};
+$('next').onclick=()=>seek(ACT[act(J.t)+1]??END-6);
+$('prev').onclick=()=>{const a=act(J.t);seek(J.t-ACT[a]>3?ACT[a]:ACT[Math.max(a-1,0)])};
+$('seekr').addEventListener('pointerdown',()=>seekDrag=true);
+addEventListener('pointerup',()=>seekDrag=false);
+$('seekr').oninput=e=>seek(+e.target.value);
+$('mute').onclick=()=>{MUTE=!MUTE;$('mute').textContent=MUTE?'صدا: خاموش':'صدا: روشن'};
+$('rm').onclick=()=>{RM=!RM;$('rm').classList.toggle('on',RM);$('rm').setAttribute('aria-pressed',RM)};
+$('rm').classList.toggle('on',RM);
+$('sciBtn').onclick=$('sciBtn2').onclick=$('sciBtn3').onclick=()=>$('sci').classList.add('on');$('sciX').onclick=()=>$('sci').classList.remove('on');
+$('q2').addEventListener('input',e=>{$('qual').value=e.target.value;setAuto(false);outs()});
+$('qual').addEventListener('input',e=>{$('q2').value=e.target.value;setAuto(false)});
+$('autoQ').onclick=$('autoQ2').onclick=()=>setAuto(!AUTO);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&J.on&&!J.paused){J.paused=true;$('pause').textContent='▶'}});
+if(!glOK){$('go').disabled=true;$('go').textContent='این مرورگر WebGL2 ندارد'}
+
+/* ارتفاع نوار پایین را اندازه می‌گیرد تا کپشن هیچ‌وقت با آن برخورد نکند */
+(()=>{const bar=$('bar'),set=()=>document.documentElement.style.setProperty('--barh',bar.offsetHeight+'px');
+ if(window.ResizeObserver)new ResizeObserver(set).observe(bar);addEventListener('resize',set);set()})();
+
+/* ───── ارتقاها: بازنشانی، پیش‌تنظیم، ورودی عددی، سطح‌ها، راهنما، اشتراک ───── */
+const DEF={dist:16,incl:8,temp:9000,outer:12,expo:1,bloom:.8,qual:matchMedia('(pointer:coarse)').matches?.45:.6};
+const SWK={tDisk:'disk',tLens:'lens',tDop:'dop',tJet:'jet',tGrid:'grid',tSpin:'spin',tTour:'tour'};
+const SWDEF={disk:1,lens:1,dop:1,jet:0,grid:0,spin:1,tour:0};
+const setFlag=(k,v)=>{S[k]=v?1:0;setSw(Object.keys(SWK).find(i=>SWK[i]===k),v)};
+function resetCamera(){$('dist').value=DEF.dist;$('incl').value=DEF.incl;S.yaw=.6;outs()}
+function resetGroup(g){
+ if(g==='view'){resetCamera();setFlag('spin',1);setFlag('tour',0)}
+ if(g==='par'){for(const k of['temp','outer','expo','bloom'])$(k).value=DEF[k];$('qual').value=$('q2').value=DEF.qual;setAuto(true)}
+ if(g==='phen')for(const k of['disk','lens','dop','jet','grid'])setFlag(k,SWDEF[k]);
+ outs()}
+document.querySelectorAll('[data-reset]').forEach(b=>b.onclick=()=>resetGroup(b.dataset.reset));
+const PRE={
+ cine:{v:{dist:18,incl:6,temp:6500,outer:14,expo:1.15,bloom:1},f:{disk:1,lens:1,dop:0,jet:0,grid:0,spin:1}},
+ sci:{v:{dist:14,incl:25,temp:9000,outer:12,expo:1,bloom:.3},f:{disk:1,lens:1,dop:1,jet:0,grid:0,spin:0}},
+ hot:{v:{dist:40,incl:30,temp:30000,outer:18,expo:.8,bloom:.9},f:{disk:1,lens:1,dop:1,jet:1,grid:0,spin:1}},
+ flat:{v:{dist:16,incl:20,temp:9000,outer:12,expo:1,bloom:.5},f:{disk:1,lens:0,dop:1,jet:0,grid:1,spin:0}}};
+document.querySelectorAll('.presets button').forEach(b=>b.onclick=()=>{const P=PRE[b.dataset.p];
+ for(const[k,v]of Object.entries(P.v))$(k).value=v;
+ setFlag('tour',0);for(const[k,v]of Object.entries(P.f))setFlag(k,v);
+ outs();b.classList.add('on');toast('پیش‌تنظیم اعمال شد: '+b.textContent)});
+$('panelBh').addEventListener('input',()=>document.querySelectorAll('.presets button.on').forEach(b=>b.classList.remove('on')));
+$('panelBh').addEventListener('toggle',e=>{const d=e.target;
+ if(d.open&&d.matches('.grp:not(.phen)'))$('panelBh').querySelectorAll('.grp:not(.phen)').forEach(o=>{if(o!==d)o.open=false})},true);
+/* ورودی عددی دقیق: کلیک روی عدد */
+const toEn=t=>t.replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٫,]/g,'.').replace(/٬/g,'').replace(/−/g,'-');
+document.querySelectorAll('.row output').forEach(o=>o.title='کلیک برای تایپ مقدار دقیق');
+document.addEventListener('click',e=>{const o=e.target.closest('.row output');if(!o||o.querySelector('input'))return;
+ const sl=o.parentElement.querySelector('input[type=range]'),isM=sl.id==='mass',cur=isM?10**+sl.value:+sl.value;
+ const inp=document.createElement('input');inp.type='text';inp.inputMode='decimal';inp.className='numin';inp.value=String(+cur.toPrecision(6));inp.setAttribute('aria-label','مقدار دقیق');
+ o.textContent='';o.append(inp);inp.focus();inp.select();let done=false;
+ const commit=ok=>{if(done)return;done=true;
+  if(ok){let v=parseFloat(toEn(inp.value));if(isFinite(v)){if(isM)v=Math.log10(Math.max(v,1));
+   sl.value=Math.min(+sl.max,Math.max(+sl.min,v));sl.dispatchEvent(new Event('input',{bubbles:true}))}}
+  inp.remove();outs();if(sl.id==='mass'||sl.id==='robs')calc()};
+ inp.onkeydown=ev=>{if(ev.key==='Enter')commit(true);else if(ev.key==='Escape')commit(false)};inp.onblur=()=>commit(true)});
+/* سطح‌های نمایش */
+let LEVEL='sci';
+function setLevel(l){document.body.classList.remove('lvl-simple','lvl-sci','lvl-cine');document.body.classList.add('lvl-'+l);LEVEL=l;
+ document.querySelectorAll('#lvl button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));if(l==='cine')toast('برای بازگشت: Esc یا دکمهٔ بالا')}
+document.querySelectorAll('#lvl button').forEach(b=>b.onclick=()=>setLevel(b.dataset.l));
+$('uiBack').onclick=()=>setLevel('sci');
+addEventListener('keydown',e=>{if(e.key==='Escape'&&LEVEL==='cine')setLevel('sci')});
+/* راهنمای پدیده‌ها */
+const HELP={
+ tDisk:'قرص برافزایشی: گاز داغ و چرخانی که به دور سیاه‌چاله می‌گردد. لبهٔ درونی آن در ۳ برابر شعاع شوارتزشیلد (آخرین مدار پایدار) است.',
+ tLens:'همگرایی گرانشی: گرانش مسیر نور را خم می‌کند؛ به همین دلیل پشت و زیر سیاه‌چاله را هم می‌بینید. خاموش‌کردنش نمای بدون خمیدگی را نشان می‌دهد.',
+ tDop:'دوپلر و انتقال گرانشی: سمتی از قرص که به سوی شما می‌چرخد آبی‌تر و پرنورتر دیده می‌شود، و نور نزدیک افق سرخ‌تر و کم‌نورتر.',
+ tJet:'فوران: ستون‌های ماده با سرعتی نزدیک به نور در امتداد محور (نمای کوازار). سمتِ نزدیک‌شونده به‌دلیل پرتوافکنی نسبیتی روشن‌تر است. شکل و روشنایی آن نمایشی است.',
+ tGrid:'شبکهٔ آسمان: خطوط طول و عرض آسمان پس‌زمینه؛ تغییر شکل آن‌ها خمیدگی مسیر نور را نشان می‌دهد.'};
+const hl=$('helpList');
+for(const[id,txt]of Object.entries(HELP)){const sw=$(id),w=document.createElement('div'),box=document.createElement('div'),h=document.createElement('button'),name=sw.querySelector('span').textContent;
+ w.className='swrap';box.className='helpbox';box.hidden=true;box.textContent=txt;
+ if(sw.dataset.adv){w.classList.add('adv');box.classList.add('adv')}
+ h.className='help';h.textContent='؟';h.setAttribute('aria-label','راهنما: '+name);h.setAttribute('aria-expanded','false');
+ h.onclick=()=>{box.hidden=!box.hidden;h.setAttribute('aria-expanded',!box.hidden)};
+ sw.replaceWith(w);w.append(sw,h);w.after(box);
+ const p=document.createElement('p'),b=document.createElement('b');b.textContent=name+': ';p.append(b,txt.slice(txt.indexOf(':')+2));hl.append(p)}
+/* تخمین زندهٔ g قرص */
+function updPhys(){const el=$('physInfo');if(!S.disk){el.textContent='';return}
+ if(!S.dop){el.textContent='قرص: بدون انتقال دوپلر و گرانشی';return}
+ const r=4.08,v=Math.sqrt(.5/(r-1)),gg=Math.sqrt(1-1.5/r),sI=Math.cos($('incl').value*Math.PI/180),T=+$('temp').value;
+ const gb=gg/(1-v*sI),gr=gg/(1+v*sI),rd=x=>Math.round(x/100)*100;
+ el.innerHTML=`g قرص (r≈۴٫۱ r_s): <b>${fa(gr,2)}–${fa(gb,2)}</b> · T≈ ${fa(rd(T*gr),0)}–${fa(rd(T*gb),0)} K`;
+ el.title='تخمین نیمه‌تحلیلی در اوج دمای قرص: سرعت مداری محلی و انتقال گرانشی؛ خمیدگی مسیر نور در نظر گرفته نشده است.'}
+setInterval(updPhys,300);updPhys();
+/* اشتراک پیوند */
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2400)}
+const NUMK=['dist','incl','temp','outer','expo','bloom'],SHK=['disk','lens','dop','jet','grid','spin'];
+function stateStr(){const q=new URLSearchParams();for(const k of NUMK)q.set(k,$(k).value);
+ q.set('sw',SHK.filter(k=>S[k]).join(','));q.set('lvl',LEVEL);q.set('yaw',S.yaw.toFixed(2));return q.toString()}
+function applyState(str){const q=new URLSearchParams(str);
+ for(const k of NUMK)if(q.has(k)){const v=parseFloat(q.get(k));if(isFinite(v))$(k).value=Math.min(+$(k).max,Math.max(+$(k).min,v))}
+ if(q.has('sw')){const on=q.get('sw').split(',');for(const k of SHK)setFlag(k,on.includes(k))}
+ if(q.has('yaw')){const y=parseFloat(q.get('yaw'));if(isFinite(y))S.yaw=y}
+ if(['simple','sci','cine'].includes(q.get('lvl')))setLevel(q.get('lvl'));outs()}
+$('share').onclick=async()=>{const url=location.href.split('#')[0]+'#'+stateStr();
+ try{await navigator.clipboard.writeText(url);toast('پیوند با تنظیمات فعلی کپی شد')}catch(e){history.replaceState(null,'','#'+stateStr());toast('پیوند در نوار آدرس قرار گرفت')}};
+if(location.hash.length>1)try{applyState(location.hash.slice(1))}catch(e){console.warn(e)}
+
+
+/* ───── برند: لوگو و مُهر عکس ───── */
+const LOGO_IMG=new Image();LOGO_IMG.src=LOGO;
+document.querySelectorAll('img.logo').forEach(i=>i.src=LOGO);
+function shotOut(){const o=document.createElement('canvas');o.width=cv.width;o.height=cv.height;const x=o.getContext('2d');x.drawImage(cv,0,0);
+ const m=Math.min(o.width,o.height),sz=Math.max(28,Math.round(m*.07)),pad=Math.round(sz*.4);
+ x.globalAlpha=.85;try{x.drawImage(LOGO_IMG,o.width-sz-pad,o.height-sz-pad,sz,sz)}catch(e){}
+ x.font=`600 ${Math.round(sz*.36)}px Vazirmatn,VazirLocal,Tahoma,sans-serif`;x.textAlign='right';x.textBaseline='middle';x.direction='rtl';
+ x.shadowColor='#000';x.shadowBlur=6;x.fillStyle='#e8edf5';x.fillText('هندسه‌ی پروین',o.width-sz-pad*1.4,o.height-pad-sz/2);
+ o.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='black-hole-hendeseh-parvin.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)})}
+console.log('%cهندسه‌ی پروین · آزمایشگاه سیاه‌چاله','color:#D6A45E;font-weight:700');
+
+/* ───── آزمون خودکار فیزیک (خروجی در کنسول؛ selfTest() برای اجرای دوباره) ───── */
+function selfTest(){const Msgr=4.297e6;
+ const cap=ray(BC-.01).cap,esc=!ray(BC+.01).cap;
+ const rows=[
+  ['b بحرانی ≈ ۲٫۵۹۸',BC,2.598076,1e-5],
+  ['قطر سایه (r_s) ≈ ۵٫۱۹۶',2*BC,5.196152,1e-5],
+  ['دورهٔ ISCO کمان A* (ثانیه) ≈ ۱۹۵۴',Phys.iscoPeriod(Msgr),1954,.01],
+  ['زمان ویژهٔ افق تا تکینگی (ثانیه) ≈ ۲۸٫۲',Phys.tauHorizon(Msgr),28.2,.01],
+  ['کشند افق کمان A* (g) ≈ 1e-4',Phys.tidalG(Msgr),1.0e-4,.05],
+  ['سرعت سهموی در ۲۶ r_s (c) ≈ ۰٫۱۹۶',Phys.parabolicSpeed(26),.196,.01],
+  ['پرتو b<b_c سقوط می‌کند',cap?1:0,1,0],['پرتو b>b_c می‌گریزد',esc?1:0,1,0],
+  ['انحراف دقیق b=۲۰۰ ضربدر b ≈ ۱۱۴٫۶ (۲/b به درجه)',Opt.deflection(200)*200,114.59,.01],
+  ['انحراف دقیق b=۵ در برابر مسیر عددی',Opt.deflection(5),ray(5).turn*180/Math.PI,.02],
+  ['نیم‌زاویهٔ مخروط سقوط در r=۳ برابر ۴۵°',Opt.escapeCone(3).psi*180/Math.PI,45,1e-6],
+  ['منبع r=۳، ψ=۱۳۴° می‌گریزد',emitRay(3,134).cap?0:1,1,0],['منبع r=۳، ψ=۱۳۶° سقوط می‌کند',emitRay(3,136).cap?1:0,1,0],
+  ['مدار ۶ r_s با ۰٫۹۵: پایستگی انرژی',(()=>{const p=Opt.particle(6,.95),E2=p.E**2;Opt.advance(p,400);const r=Math.hypot(p.x,p.y),vr=(p.x*p.vx+p.y*p.vy)/r;return 1+(vr*vr+Opt.V(r,p.L)-E2)})(),1,1e-5],
+  ['تقدّم حضیض مدار ۶ r_s با ۰٫۹۵ (درجه) ≈ ۲۰۴٫۶',(()=>{const p=Opt.particle(6,.95);Opt.advance(p,1500);const q=p.peris;return(q[2].phi-q[1].phi-2*Math.PI)*180/Math.PI})(),204.6,.01]];
+ const out=rows.map(([n,v,e,tol])=>({آزمون:n,مقدار:v,انتظار:e,قبول:Math.abs(v-e)<=Math.max(tol*Math.abs(e),1e-12)||(tol===0&&v===e)}));
+ console.table(out);return out.every(r=>r.قبول)}
+try{selfTest()}catch(e){console.warn('selfTest',e)}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
